@@ -1,64 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-21": [
-   {
-    "lang": "vi",
-    "story": "VN-Index 20/11 đóng cửa 1.688,79 điểm (-0,83 điểm, -0,05%), cả tuần giảm 2,66%; khối ngoại bán ròng gần 900 tỷ đồng, phiên bán ròng thứ tư liên tiếp."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa xác nhận gần nhất 20.600 đồng (19/11, -150 đồng, -0,72%); phiên 20/11 khối ngoại mua ròng khoảng 16 tỷ đồng, tự doanh mua ròng khoảng 21 tỷ đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 20/11 còn 129,2 - 134,2 triệu đồng/lượng; vàng thế giới quanh 3.545 USD/ounce; tỷ giá trung tâm 25.659 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Xăng dầu giảm giá kỳ thứ năm liên tiếp: E5 RON92 18.576 đồng/lít, E10 19.100 đồng/lít."
-   },
-   {
-    "lang": "vi",
-    "story": "Bộ Y tế: kế hoạch bảo hiểm y tế toàn dân giai đoạn mới; tiêu chuẩn cơ sở khám chữa bệnh ngoài bệnh viện từ 1/1/2027."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson B shares fall about 3 percent to 101.70 SEK in Friday's tech rout; FCC votes to bar China Mobile, China Telecom and China Unicom from direct US phone-number access; VodafoneThree to trial Nokia AI-RAN on Nvidia chips."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street Friday: S&P 500 -3.7 percent into correction, Nasdaq -5.3 percent, chip index -10.7 percent; SEC reportedly examining Nvidia's accounting."
-   },
-   {
-    "lang": "en",
-    "story": "Iran: Washington says no talks; Tehran offers to reopen Hormuz within a week if the blockade lifts."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: ATP Finals semifinals set, Alcaraz v Shelton; Antoine Mille's double lifts Troyes past ten-man Le Havre, 3-1."
-   },
-   {
-    "lang": "en",
-    "story": "Science: Nature Health model says potassium-enriched salt could prevent about 2.96 million deaths; Marburg sequencing hints at wider circulation in East and Central Africa."
-   },
-   {
-    "lang": "fr",
-    "story": "Sénat : une motion d'arrêt des débats rejetée par 249 voix contre 19 ; la partie recettes court jusqu'au 28 ou 29 novembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Incendie du lycée Nelson-Mandela à Nantes : deux élèves de 16 ans mis en examen, dégâts de 2 à 4 millions d'euros."
-   },
-   {
-    "lang": "fr",
-    "story": "Rugby : France-Argentine ce soir au Stade de France, une victoire bonifiée mène les Bleus en finale à Londres."
-   },
-   {
-    "lang": "fr",
-    "story": "Football : Antoine Mille signe un doublé dans la victoire de Troyes sur Le Havre, réduit à dix."
-   }
-  ],
   "2026-11-22": [
    {
     "lang": "vi",
@@ -619,6 +561,72 @@
    {
     "lang": "fr",
     "story": "Épargne : les retraits sur certains livrets dépassent les dépôts ; 500 000 cartouches de protoxyde d'azote saisies."
+   }
+  ],
+  "2026-12-01": [
+   {
+    "lang": "vi",
+    "story": "VN-Index 30/11 giảm 1,26 điểm (-0,08%) xuống 1.652,64; thanh khoản HOSE khoảng 10.772 tỷ đồng, thấp nhất khoảng 3 tháng; khối ngoại bán ròng khoảng 630 tỷ, VIC kéo chỉ số mất khoảng 8 điểm."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: tăng 0,99% phiên 30/11 từ giá tham chiếu 20.150 đồng (khoảng 20.350 đồng, tự tính); khối ngoại mua ròng khoảng 60,7 tỷ đồng, tự doanh cũng mua ròng."
+   },
+   {
+    "lang": "vi",
+    "story": "Vàng SJC sáng 1/12: 131,2 - 135,7 triệu đồng/lượng; vàng thế giới khoảng 3.647 USD/ounce, giảm tháng thứ ba liên tiếp; Vietcombank bán USD 26.030 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Phó Thủ tướng Hồ Quốc Dũng họp 7 địa phương về mưa lũ: không thiệt hại về người, 5.536 nhà ngập, 1.412 hộ sơ tán; Đà Nẵng xin gần 1.400 tỷ đồng cho tái định cư; nhắc chuẩn bị El Niño 2027."
+   },
+   {
+    "lang": "vi",
+    "story": "Từ 1/12 có hiệu lực: Luật 23/2026/QH16 (Ngân hàng Nhà nước, phòng chống rửa tiền, tổ chức tín dụng), Thông tư 57 của NHNN, Thông tư 89 kiểm tra trên máy tính, Nghị định 370 và 386."
+   },
+   {
+    "lang": "en",
+    "story": "Telecom: November Mobility Report puts 6G at 590 million lines by 2032, first launches 2030; Viettel starts selling Starlink satellite internet; Huawei touts OSCAR efficiency gain."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street Monday: Nasdaq +1.45%, S&P 500 +0.65% to 7,344.73, Dow +0.1%; November worst for S&P and Nasdaq since 2008; Fed hike odds near 99 percent for December 9, jobs report Friday."
+   },
+   {
+    "lang": "en",
+    "story": "Reports of Tesla-SpaceX merger talks; Anthropic shares up almost 16 percent."
+   },
+   {
+    "lang": "en",
+    "story": "Apple signs deals with 20+ publishers; Google adds search-training opt-out; Nvidia overhauls compliance before Huang's House testimony; DeepSeek releases V4 preview."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: weekend air strikes kill six, Russia hits energy grid; Iran says indirect talks stalled but Hormuz offer stands."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Tottenham beat Sunderland 2-0 (Maddison two), Newcastle beat Brighton 1-0, Como beat Juventus 3-0, Everton and Liverpool draw 1-1; Raiders beat Browns 16-13, Watson leg injury."
+   },
+   {
+    "lang": "en",
+    "story": "Science: Nature Water study finds irregular tap water raises child diarrhea risk 47 percent; protein SHP blocks cartilage-destroying enzymes; Cornell reports B12 role in cell energy."
+   },
+   {
+    "lang": "fr",
+    "story": "Financement libyen : la cour d'appel condamne Nicolas Sarkozy à cinq ans de prison ferme pour association de malfaiteurs, sans mandat de dépôt ; pourvoi en cassation annoncé."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget 2027 : le Sénat adopte la partie recettes (194 voix contre 119), déficit prévu à 5,1 % ; examen des dépenses jusqu'au 9 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Grève du 1er décembre dans la fonction publique (huit syndicats, environ 150 manifestations), sans appel national SNCF ni RATP."
+   },
+   {
+    "lang": "fr",
+    "story": "CAC 40 : 8 150 points (-0,07 %), +2,27 % sur novembre ; Stellantis -4,3 % après HSBC ; gaz +5,8 % et Free Mobile absorbée par Free au 1er décembre."
    }
   ]
  }
