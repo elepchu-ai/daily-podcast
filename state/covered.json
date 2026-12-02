@@ -1,76 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-22": [
-   {
-    "lang": "vi",
-    "story": "Phiên 20/11: VN-Index 1.688,79 điểm (-0,83), thanh khoản tăng hơn 6% lên khoảng 15.930 tỷ đồng; vùng đáy tháng 7 là hỗ trợ cần theo dõi."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa 20/11 ở 21.200 đồng (+600 đồng, +2,91%), khối lượng khoảng 13,2 triệu cổ phiếu, cùng VIC, STB, GAS đóng góp hơn 5 điểm cho VN-Index."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 21/11: 128,5 - 133,5 triệu đồng/lượng, giảm thêm 700 nghìn; chênh với thế giới khoảng 22,76 triệu; USD Vietcombank bán ra 25.980 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Quốc hội bế mạc kỳ họp thứ hai: 38 luật, 18 nghị quyết; 5 dự án chuyển sang kỳ họp thứ ba."
-   },
-   {
-    "lang": "vi",
-    "story": "Thông tư 172/2026/TT-BCA về giải quyết khiếu nại trong Công an nhân dân có hiệu lực; không khí lạnh mới từ đêm 23/11, mưa lớn miền Trung dự báo 25-29/11."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: DNB and Ericsson win TM Forum Level 4 autonomy validation for RAN fault management (98 percent of incidents resolved); Nokia optics power CMC Networks' EMEA-R corridor; Ericsson weekly buyback of 500,000 B shares at about SEK 105."
-   },
-   {
-    "lang": "en",
-    "story": "Starlink: Musk floats a rooftop cell unit for dead zones (2027 target); Brazil's Anatel formalises S-band spectrum for Starlink and AST SpaceMobile."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: deadly Russian strike on Kyiv, sirens in Polish cities, Denmark expels Russian defence attaché."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street Friday: Nvidia reportedly down about 14 percent after SEC accounting probe report."
-   },
-   {
-    "lang": "en",
-    "story": "Iran: Trump claims total control of Hormuz; Tehran says it can reopen the strait in a day under its conditions; talks expected to resume."
-   },
-   {
-    "lang": "en",
-    "story": "COP31 in Antalya runs into overtime; draft reportedly admits the 1.5 degree goal is missed, fossil fuel language disputed."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Alcaraz beats Shelton 3-6, 6-3, 7-6 and meets Zverev in the ATP Finals final; France beat Argentina 45-17 and face South Africa in the Nations Championship final."
-   },
-   {
-    "lang": "en",
-    "story": "Science: study suggests rising and sinking continents erased over a billion years of Earth's rock record."
-   },
-   {
-    "lang": "fr",
-    "story": "Samedi : 82 500 manifestants selon l'Intérieur contre 106 000 une semaine plus tôt, 144 interpellations, neuf membres des forces de l'ordre blessés à Bordeaux."
-   },
-   {
-    "lang": "fr",
-    "story": "Rugby : le XV de France bat l'Argentine 45-17 et affrontera l'Afrique du Sud en finale à Londres."
-   },
-   {
-    "lang": "fr",
-    "story": "Football : PSG, leader avec 23 points, joue à Nice ce soir."
-   },
-   {
-    "lang": "fr",
-    "story": "Le préfet de Centre-Val de Loire, Hugues Moutouh, soupçonné de fuites sur des enquêtes visant le RN, demande à être relevé de ses fonctions."
-   }
-  ],
   "2026-11-23": [
    {
     "lang": "vi",
@@ -627,6 +557,60 @@
    {
     "lang": "fr",
     "story": "CAC 40 : 8 150 points (-0,07 %), +2,27 % sur novembre ; Stellantis -4,3 % après HSBC ; gaz +5,8 % et Free Mobile absorbée par Free au 1er décembre."
+   }
+  ],
+  "2026-12-02": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 1/12 tăng 23,43 điểm (+1,42%) lên 1.676,07; HOSE khoảng 12.753 tỷ đồng, khối ngoại bán ròng khoảng 250 tỷ; kháng cự 1.700 điểm."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: phiên sáng 1/12 tăng 5,16% lên 21.400 đồng (tham chiếu 20.350), có lúc chạm 21.750; chưa có giá đóng cửa xác nhận."
+   },
+   {
+    "lang": "vi",
+    "story": "Vàng SJC sáng 2/12: khoảng 130,8 - 135,3 triệu đồng/lượng, giảm; vàng thế giới quanh 3.600-3.660 USD/ounce."
+   },
+   {
+    "lang": "vi",
+    "story": "Tổng Bí thư Tô Lâm kêu gọi Phú Quốc thành mô hình đô thị đảo trước APEC 2027."
+   },
+   {
+    "lang": "vi",
+    "story": "Từ 5/12 chuyên gia công nghệ nước ngoài, gồm AI, được miễn giấy phép lao động; sạt lở cắt đường sắt Bắc Nam, trung chuyển khoảng 2.000 hành khách."
+   },
+   {
+    "lang": "en",
+    "story": "Telecom: Nokia +3.7% after multi-year Utility Connect 450 MHz deal in the Netherlands; Rakuten Mobile picks Samsung for next 5G phase; Telecom Argentina cleared to take control of Telefónica Móviles Argentina."
+   },
+   {
+    "lang": "en",
+    "story": "US stocks rebound Tuesday after the worst November since 2008: Nasdaq closes near 24,800, Dow near 50,935; dollar slips from a 20-month high while Treasury yields keep rising."
+   },
+   {
+    "lang": "en",
+    "story": "Iran: Ghalibaf says Hormuz stays shut until US blockade lifts; Iran claims three tankers hit mines, US denies; Iran welcomes Russian Hormuz proposal."
+   },
+   {
+    "lang": "en",
+    "story": "Sport results: Coventry beat Ipswich 2-0 in the Championship; Panthers beat Buccaneers 38-20 on Monday night football; South Africa won the first ODI against Bangladesh."
+   },
+   {
+    "lang": "en",
+    "story": "Science: Viagra may block cancer spread by cutting cholesterol supply to tumor cells."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget : Lecornu prêt à engager la responsabilité du gouvernement, texte voulu avant Noël, déficit visé à 5 % en 2027, croissance sous 1 %."
+   },
+   {
+    "lang": "fr",
+    "story": "Conseil d'État saisi d'un texte rectificatif en cas d'échec."
+   },
+   {
+    "lang": "fr",
+    "story": "QAG : Lecornu répond à Panot que la majorité pénale suivrait le vote à 16 ans."
    }
   ]
  }
