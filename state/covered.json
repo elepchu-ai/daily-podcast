@@ -1,64 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-23": [
-   {
-    "lang": "vi",
-    "story": "VN-Index đóng cửa 1.688,79 điểm (20/11), cả tuần giảm 2,66%, dưới MA10 và MA20; vùng dao động dự kiến 1.650-1.700, kháng cự 1.700-1.720; P/E khoảng 10,7 lần so với trung bình năm năm 12,9 lần."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa xác nhận gần nhất 20/11 ở 21.200 đồng (+600 đồng, +2,91%), khối lượng khoảng 13,2 triệu cổ phiếu; BSC khuyến nghị MUA, giá mục tiêu 28.300 đồng, P/B khoảng 1,25 lần."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC 22/11 giữ 128,5 - 133,5 triệu đồng/lượng; vàng thế giới chốt tuần khoảng 3.539,9 USD/ounce, chênh khoảng 22,6 triệu đồng/lượng."
-   },
-   {
-    "lang": "vi",
-    "story": "Ngân hàng: CafeF 22/11 cho biết Vietcombank không còn được định giá cao nhất ngành, tám mã ngân hàng giao dịch dưới giá trị sổ sách."
-   },
-   {
-    "lang": "vi",
-    "story": "Ngày Văn hóa Việt Nam 24/11; không khí lạnh mới từ đêm nay."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson and Telia Sweden sign a 6G memorandum and start upper 6 GHz field trials; Ericsson's EMEA networks head says Saudi operators look beyond data revenue; Nokia expands autonomous-network partnership with One New Zealand."
-   },
-   {
-    "lang": "en",
-    "story": "Tennis: Alcaraz beats Zverev 6-2, 7-6 to win his first ATP Finals title."
-   },
-   {
-    "lang": "en",
-    "story": "Rugby: Nations Championship finals weekend in London, 27 to 29 November."
-   },
-   {
-    "lang": "en",
-    "story": "Nvidia's first earnings without Huang beat expectations; board says it will not reinstate him."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Zelensky warns of major Russian strikes Monday night and Tuesday."
-   },
-   {
-    "lang": "fr",
-    "story": "Football : PSG s'impose 3-2 à Nice, huitième victoire de suite en Ligue 1."
-   },
-   {
-    "lang": "fr",
-    "story": "Sécu : le Sénat a adopté le budget en première lecture, CMP à partir du 26 novembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Maileva (La Poste) : vol de données touchant environ 22 millions de personnes, enquête judiciaire ouverte."
-   },
-   {
-    "lang": "fr",
-    "story": "Gard et Hérault : communes inondées deux fois en trois semaines, débat sur la double franchise."
-   }
-  ],
   "2026-11-24": [
    {
     "lang": "vi",
@@ -611,6 +553,48 @@
    {
     "lang": "fr",
     "story": "QAG : Lecornu répond à Panot que la majorité pénale suivrait le vote à 16 ans."
+   }
+  ],
+  "2026-12-03": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 2/12 giảm 6,33 điểm (-0,38%) còn 1.669,74; 189 mã giảm, 115 mã tăng; khối ngoại bán ròng; hỗ trợ 1.665-1.675, kháng cự 1.700."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: chưa có giá đóng cửa 2/12 được xác minh; cùng VCB, VPB gây áp lực lên chỉ số; mốc xác nhận gần nhất 26/11 là 19.650 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Techcombank huy động khoản vay hợp vốn quốc tế khoảng 1,45 tỷ USD từ 28 định chế, kỳ hạn 3-4 năm, vượt hơn 45% mục tiêu ban đầu."
+   },
+   {
+    "lang": "en",
+    "story": "Telecom: EIB invests 433 million euros in Vodacom networks across five African countries, using Ericsson and Nokia equipment."
+   },
+   {
+    "lang": "en",
+    "story": "Iran: Trump says the US no longer seeks a deal; more tanker mine strikes reported in Hormuz; Brent above 96 dollars."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: Russian strikes kill five and damage a key bridge; Kharkiv bus station strike kills at least six; Rubio warns of wider war."
+   },
+   {
+    "lang": "en",
+    "story": "Markets: chip stocks lead Tuesday, 10-year Treasury yield above 5 percent."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget : Lecornu évoque le 49.3 en Conseil des ministres mais privilégie un vote ; le RN annonce qu'il ne votera pas le budget."
+   },
+   {
+    "lang": "fr",
+    "story": "Hausse du prix du gaz : des familles inquiètes."
+   },
+   {
+    "lang": "fr",
+    "story": "Le 40e Téléthon les 4 et 5 décembre ; natation en petit bassin à Pékin jusqu'au 6 décembre sur France 3."
    }
   ]
  }
