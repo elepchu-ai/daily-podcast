@@ -1,68 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-24": [
-   {
-    "lang": "vi",
-    "story": "Phiên 23/11: VN-Index +8,35 điểm (+0,49%) lên 1.697,14; HNX-Index -1,01% còn 232,23; sàn nghỉ 24/11, mở lại 25/11."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: chưa có giá đóng cửa 23/11 được xác minh; mốc xác nhận gần nhất 20/11 là 21.200 đồng; lợi nhuận trước thuế quý III 10.375 tỷ đồng (+25,8%), vốn điều lệ trên 106.000 tỷ sau cổ phiếu thưởng 50%."
-   },
-   {
-    "lang": "vi",
-    "story": "NHNN yêu cầu giảm lãi suất huy động ít nhất 0,5 điểm % trước cuối năm, thanh tra ngay trong tháng 11."
-   },
-   {
-    "lang": "vi",
-    "story": "Tín dụng hết quý III tăng 11,59% so với đầu năm; kỳ vọng cả năm nâng lên 16,4%."
-   },
-   {
-    "lang": "vi",
-    "story": "Không khí lạnh liên tiếp ở miền Bắc, vùng núi có nơi dưới 9 độ."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: top five vendors hold 96% of RAN revenue in H1 2026, Huawei strong and Ericsson softer; Nokia warns of rising equipment costs from chip shortages."
-   },
-   {
-    "lang": "en",
-    "story": "Hormuz: at least three more ships hit over the weekend, highest attack pace since February; Trump leans toward resuming strikes after New Year."
-   },
-   {
-    "lang": "en",
-    "story": "COP31 in Antalya reportedly ends without a deal, US absent."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Russian ships hit by suspected drones; Poland reports Russian airspace violation, Rutte pledges defence."
-   },
-   {
-    "lang": "en",
-    "story": "Science: Yale team says drugs, diet and exercise can slow biological ageing, supplements largely ineffective."
-   },
-   {
-    "lang": "fr",
-    "story": "Sommet Choose France lundi : le gouvernement met en avant les investissements de 2026."
-   },
-   {
-    "lang": "fr",
-    "story": "Macron relance une règle d'or budgétaire dans la Constitution."
-   },
-   {
-    "lang": "fr",
-    "story": "Villepin, candidat à la présidentielle, évoque un gouvernement de mission."
-   },
-   {
-    "lang": "fr",
-    "story": "Mayotte : un sixième escadron de gendarmerie et 20 policiers annoncés par Lecornu."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget : ordonnances possibles après le 26 novembre (Sécu) et le 17 décembre (PLF)."
-   }
-  ],
   "2026-11-25": [
    {
     "lang": "vi",
@@ -595,6 +533,68 @@
    {
     "lang": "fr",
     "story": "Le 40e Téléthon les 4 et 5 décembre ; natation en petit bassin à Pékin jusqu'au 6 décembre sur France 3."
+   }
+  ],
+  "2026-12-04": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 3/12 giảm 20 điểm (-1,2%) còn 1.649,74; 74 mã tăng, 234 mã giảm; khối ngoại bán ròng khoảng 976 tỷ đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: giảm khoảng 0,9% phiên 3/12, khối ngoại mua ròng khoảng 37 tỷ đồng; mốc đóng cửa xác nhận gần nhất 26/11 là 19.650 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Vàng SJC sáng 4/12: 132 - 136 triệu đồng/lượng; vàng thế giới trên 3.700 USD/ounce; USD Vietcombank 26.490 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Miền Trung mưa lớn từ nam Quảng Trị đến Quảng Ngãi, có nơi trên 120 mm, cảnh báo lũ quét, sạt lở."
+   },
+   {
+    "lang": "vi",
+    "story": "Kỳ điều hành chiều 4/12: dự báo giá xăng tăng, dầu giảm; khánh thành bệnh viện hữu nghị Lào - Việt Nam tại Hủa Phăn."
+   },
+   {
+    "lang": "en",
+    "story": "Telecom: report says Ericsson trims 5G traffic outlook, pitches software upgrade for AI-RAN; Verizon and Ericsson prepare AI RAN automation rollout; Nokia CFO sees flat market."
+   },
+   {
+    "lang": "en",
+    "story": "Telecom: Huawei wins four Glotel awards; AI-RAN silicon edge over Ericsson and Nokia."
+   },
+   {
+    "lang": "en",
+    "story": "Hormuz: NYT says at least 15 ships hit since mid-November; Pentagon disputes; IRGC says tanker hit a mine."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: Germany summons Russian ambassador after strike damaged its Kyiv embassy."
+   },
+   {
+    "lang": "en",
+    "story": "Markets: Nasdaq +0.3%, S&P 500 about 7,406, Dow ends seven-day streak; bitcoin falls to about 50,861; Nvidia's Huang testifies in the Senate."
+   },
+   {
+    "lang": "en",
+    "story": "Sport and science: Doncic 45-point triple-double; ultra-processed food meta-analysis of 51 studies."
+   },
+   {
+    "lang": "fr",
+    "story": "Marchand bat le record de France du 200 m papillon en petit bassin (1'49\"31), record d'Esposito de 2002."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget : Lecornu se prépare au 49.3 (Figaro), Sénat le 9 décembre, recours possible vers le 7-8."
+   },
+   {
+    "lang": "fr",
+    "story": "Macron annonce trois nouveaux projets de petits réacteurs modulaires pour les cinq ans de France 2030."
+   },
+   {
+    "lang": "fr",
+    "story": "Levée du blocage de l'A20 par la Coordination rurale du Lot après trois jours."
    }
   ]
  }
