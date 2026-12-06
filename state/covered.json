@@ -1,68 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-26": [
-   {
-    "lang": "vi",
-    "story": "VN-Index 25/11 giảm 9,69 điểm (-0,57%) còn 1.687,45; khối ngoại bán ròng kỷ lục khoảng 5.700 tỷ đồng, riêng VIC khoảng 4.700 tỷ."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 26/11: 129,1 - 134,1 triệu đồng/lượng, giảm 0,9 triệu chiều bán; tỷ giá trung tâm 25.679 đồng/USD, kỷ lục mới."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: khoảng 20.650 - 20.700 đồng chiều 25/11, khối lượng khoảng 11,6 triệu cổ phiếu; mốc xác nhận trước đó 21.200 đồng (20/11)."
-   },
-   {
-    "lang": "vi",
-    "story": "Chính phủ: Nghị định 411/2026 về người nước ngoài làm quản lý, giảng dạy tại cơ sở giáo dục; kiện toàn Ban Chỉ đạo rà soát vướng mắc pháp luật."
-   },
-   {
-    "lang": "vi",
-    "story": "U17 Việt Nam gặp U17 Mali 20h tối nay (26/11) ở lượt cuối bảng G, sau thua Bỉ 2-3 và hòa New Zealand 3-3."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson supplies deployable 5G core for Spain's Atlas 26 military exercise; Huawei convicted on 10 of 12 counts by a US federal jury in Brooklyn."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street: Dow +0.33% to 50,182.95 after erasing a 1,100-point loss; S&P 500 -0.25%, Nasdaq -0.62%; October PCE inflation 3.8% annual."
-   },
-   {
-    "lang": "en",
-    "story": "Hormuz: IRGC says two more tankers hit mines; Trump says Iran war funded only through January."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Russian strikes cause outages in five regions; Merz warns of massive escalation."
-   },
-   {
-    "lang": "en",
-    "story": "Champions League: Lille 2-1 Bayern; PSG 2-2 Roma; Barcelona 4-1 Sabah, Liverpool 3-0 Viking, Inter 2-0 Stuttgart."
-   },
-   {
-    "lang": "en",
-    "story": "Science: small study finds peppermint oil lowered blood pressure; depression linked to disrupted hippocampal neuron production."
-   },
-   {
-    "lang": "fr",
-    "story": "Ligue des champions : Lille bat le Bayern 2-1, le PSG tenu en échec 2-2 par la Roma."
-   },
-   {
-    "lang": "fr",
-    "story": "Conseil des ministres : bilan sur les violences faites aux femmes (bracelets anti-rapprochement, pôles judiciaires) ; mobilisation FSU le 28 novembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Grèves : sécurité privée en Île-de-France et Eurostar (FO) mobilisés le 25 novembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget de l'UE : Macron refuse toute baisse de l'enveloppe agricole et menace de reporter après la présidentielle."
-   }
-  ],
   "2026-11-27": [
    {
     "lang": "vi",
@@ -595,6 +533,64 @@
    {
     "lang": "fr",
     "story": "PSG gagne 2-0 à Toulouse en Ligue 1 ; 40e Téléthon en direct, objectif record ; le comité UNESCO de Xiamen examine le dossier du zellige."
+   }
+  ],
+  "2026-12-06": [
+   {
+    "lang": "vi",
+    "story": "Cuối tuần chứng khoán nghỉ: VN-Index tuần 30/11-4/12 tăng khoảng 5,65 điểm (+0,34%) lên 1.659,55, chấm dứt hai tuần giảm; nhóm ngân hàng chiếm 7/10 mã đóng góp điểm lớn nhất; thanh khoản dưới 10.000 tỷ đồng/phiên."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: mốc đóng cửa xác nhận gần nhất phiên 4/12 quanh 21.400 đồng; chưa có phiên mới vì cuối tuần."
+   },
+   {
+    "lang": "vi",
+    "story": "Thông báo 606/TB-VPCP: các bộ đề xuất hỗ trợ khắc phục mưa lũ miền Trung; thiệt hại hơn 4.524 tỷ đồng, hơn 32,7 km đường hư hỏng."
+   },
+   {
+    "lang": "vi",
+    "story": "Hà Nội phân luồng giao thông quanh cầu Trần Hưng Đạo từ 5/12 đến 30/6/2027; cao tốc TP.HCM - Trung Lương - Mỹ Thuận phân luồng 7-16/12 để lao dầm cầu Kênh Xáng."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Ericsson, Leonardo and the Italian Navy report 5G standalone trial results (1 Dec); Ericsson executives Nassif and Vicente step down 31 Dec; Sequans, AT&T and Ericsson paper on 4G to 5G eRedCap; Mobility Report: 5G subscriptions above 3.4 billion; European telcos eye joint 2 GHz satellite spectrum bid."
+   },
+   {
+    "lang": "en",
+    "story": "Hormuz: IRGC says five tankers caught fire Saturday evening; CENTCOM says lanes are clear of mines; reports of a US F-16 down near the strait."
+   },
+   {
+    "lang": "en",
+    "story": "Yemen: Houthis claim attack on Jeddah port after coalition strike on Ras Isa; Saudi Arabia has not confirmed."
+   },
+   {
+    "lang": "en",
+    "story": "Tech: Nvidia delays its quarterly filing amid board review, shares fall nearly 8 percent; Second Circuit revives news outlets' claims against OpenAI; EU reportedly preparing AI Act probes into OpenAI and Anthropic."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: NBA Cup Spurs 129-122 Mavericks, Hawks 107-98 76ers; Premier League: Chelsea 3-0 Liverpool; Aston Villa 3-3 Crystal Palace."
+   },
+   {
+    "lang": "en",
+    "story": "Health: empasiprubart improves grip strength in multifocal motor neuropathy trial; Finnish study ties night-owl chronotype to higher early-retirement risk."
+   },
+   {
+    "lang": "fr",
+    "story": "40e Téléthon : plus de 40 millions d'euros de promesses de dons à 19 h samedi."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget 2027 : le Sénat examine les dépenses, débat sur l'abattement de 10 % des retraités ; impasse Matignon-PS."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu veut un budget avant Noël, déficit visé à 5 %, 49.3 gardé en réserve."
+   },
+   {
+    "lang": "fr",
+    "story": "Fin de la 2G le 15 décembre : l'appel d'urgence de certaines voitures anciennes menacé."
    }
   ]
  }
