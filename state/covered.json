@@ -1,72 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-27": [
-   {
-    "lang": "vi",
-    "story": "VN-Index 26/11 giảm 57,77 điểm (-3,42%) còn 1.629,68, mạnh nhất 4 tháng; khối ngoại bán ròng khoảng 180 tỷ đồng trên HOSE; VIC giảm 6,28%."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 27/11: 129,5 - 134,5 triệu đồng/lượng (+0,4 triệu); tỷ giá trung tâm 25.676 đồng/USD (-3)."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa 26/11 khoảng 19.650 đồng (-5,07%), khối lượng khoảng 22,7 - 25,2 triệu cổ phiếu, khối ngoại bán ròng khoảng 80,5 tỷ; ông Alexandre Macaire thôi làm Phó Tổng giám đốc."
-   },
-   {
-    "lang": "vi",
-    "story": "Mỹ đề xuất thuế bổ sung lên tới 35% với hàng Việt Nam; Bộ Công Thương tiếp tục tham vấn và đàm phán."
-   },
-   {
-    "lang": "vi",
-    "story": "Kết quả World Cup U17: Việt Nam dừng bước sau thất bại 0-2 trước Mali (bàn thắng phút 56 và 82), kết thúc với 1 điểm."
-   },
-   {
-    "lang": "vi",
-    "story": "Cảnh báo lũ trên các sông từ Huế đến Khánh Hòa; Tổng Bí thư Tô Lâm chủ trì phiên họp Hội đồng Quốc phòng và An ninh."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: EE (BT) rolls out Ericsson's AI-native scheduler across London 5G, reporting about 26% faster average downloads; Samsung reportedly wants to supply SpaceX's Starlink Mobile network; Ericsson pushes ISAC sensing on 5G-Advanced, Verizon gets experimental 4.8-4.9 GHz licence."
-   },
-   {
-    "lang": "en",
-    "story": "USTR proposes excess-capacity tariffs on 14 partners, up to 20% on China, Vietnam included; nothing before January at the earliest."
-   },
-   {
-    "lang": "en",
-    "story": "Hormuz: IRGC claims two more tankers and an LNG carrier hit mines; Kuwait blames Iran for a drone attack that killed two Italians."
-   },
-   {
-    "lang": "en",
-    "story": "Europa League: Plzeň 4-0 Benfica, Milan beat Olympiacos, Bournemouth beat Celta, Leverkusen 2-0 Zagreb."
-   },
-   {
-    "lang": "en",
-    "story": "NFL Thanksgiving: Bears beat Lions 39-35 on a last-second Williams-to-Odunze touchdown; Conference League: Ajax 4-0 Thun, Brighton 4-0 Craiova."
-   },
-   {
-    "lang": "en",
-    "story": "Health: newly identified depression subtype may affect nearly one in four severe cases."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget de la Sécu 2027 : échec de la commission mixte paritaire, retour à l'Assemblée en commission le 30 novembre, séance le 7 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Mobilisation nationale du 28 novembre, la CGT élargit l'appel et réclame 10 % ; Lecornu vise des avancées mi-décembre pour la fonction publique."
-   },
-   {
-    "lang": "fr",
-    "story": "Ligue Europa : Rennes battu 3-1 à Nimègue (NEC) ; l'OM bat le Levski Sofia 1-0 (penalty de Gouiri)."
-   },
-   {
-    "lang": "fr",
-    "story": "Assemblée : journée DR (responsabilité pénale des mineurs à 16 ans) ; rumeur de dissolution avant 2027 relayée par Public Sénat."
-   }
-  ],
   "2026-11-28": [
    {
     "lang": "vi",
@@ -591,6 +525,64 @@
    {
     "lang": "fr",
     "story": "Fin de la 2G le 15 décembre : l'appel d'urgence de certaines voitures anciennes menacé."
+   }
+  ],
+  "2026-12-07": [
+   {
+    "lang": "vi",
+    "story": "Giá vàng SJC sáng 7/12: 134 - 138 triệu đồng/lượng, đứng yên so với Chủ nhật; vàng thế giới quanh 3.794 USD/ounce."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: phiên 4/12 đóng cửa 21.400 đồng; cả tuần khối ngoại mua ròng 5 phiên, tổng khoảng 346 tỷ đồng; lợi nhuận sau thuế quý 3 khoảng 8.337 tỷ đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Miền Bắc nắng nóng hiếm gặp tháng 12 (Hà Nội 31-32 độ), kéo dài đến khoảng 8/12; El Nino mạnh, ít không khí lạnh hơn thường lệ."
+   },
+   {
+    "lang": "vi",
+    "story": "Thủ tướng Séc Andrej Babis thăm chính thức Việt Nam, đi dạo phố cổ Hà Nội chiều 6/12."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Ericsson forecasts 590 million 6G subscriptions by 2032; ERIC down 1.2 percent on the week, BNP lifts target to SEK 100; FCC accepts SpaceX-Grain 800 MHz filings, comments due 8 Dec; Qualcomm to unveil AI coprocessor at MWC 2027."
+   },
+   {
+    "lang": "en",
+    "story": "Hormuz: IRGC and Iran's army say tankers hit mines Sunday; UKMTO reports three vessels struck."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: Kyiv missile attack kills at least two; Europe and Ukraine ask Moscow to name a date for talks, Peskov dismissive."
+   },
+   {
+    "lang": "en",
+    "story": "Markets: Nvidia down 7.8 percent and Nasdaq down 2.37 percent Friday; Broadcom reports Wednesday."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Verstappen wins Abu Dhabi, Antonelli world champion; Newcastle 2-1 Man United; Brentford 1-1 Arsenal."
+   },
+   {
+    "lang": "en",
+    "story": "Health: Imperial College trial of immune-based HIV treatment lets patients stop daily medication."
+   },
+   {
+    "lang": "fr",
+    "story": "Bilan du week-end du 40e Téléthon : 83 819 032 euros promis, contre 83,5 millions l'an dernier ; appels aux dons jusqu'au 11 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Ligue 1 : OM 1-0 Nice (Højbjerg, 90+4), Rennes 4-3 Brest."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget de la Sécu de retour à l'Assemblée, 49.3 possible ; Sénat sur le budget de l'État mercredi."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu annonce des mesures pour lycéens et étudiants lundi après-midi."
    }
   ]
  }
