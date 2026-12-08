@@ -1,64 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-28": [
-   {
-    "lang": "vi",
-    "story": "VN-Index 27/11 tăng 24,22 điểm (+1,49%) lên 1.653,90; khối ngoại mua ròng khoảng 562 tỷ đồng trên HOSE, chấm dứt chuỗi 7 phiên bán ròng; dầu khí tăng trần."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 28/11: 131 - 136 triệu đồng/lượng (+1,5 triệu), cao nhất một tuần; vàng thế giới quanh 3.650 USD/ounce."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: tăng 2,54% phiên 27/11 sau khi giảm 5,07% hôm trước, khoảng 20.150 đồng (ước tính từ mốc 19.650); đóng góp khoảng 1,09 điểm cho VN-Index."
-   },
-   {
-    "lang": "vi",
-    "story": "Cảnh báo lũ diện rộng từ Huế đến Khánh Hòa 27/11 - 01/12, mưa 200-400 mm, có nơi trên 600 mm."
-   },
-   {
-    "lang": "vi",
-    "story": "Xăng giảm kỳ thứ sáu liên tiếp; E5 RON92 giảm hơn 7.600 đồng/lít từ đầu tháng 11."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Germany reportedly preparing to exclude Huawei and ZTE from 5G, with Nokia, Ericsson and Samsung named as alternatives; Qualcomm unveils 2nm Snapdragon 8 Elite Gen 6 chips with Wi-Fi 8; Airtel Tanzania and Huawei expand fibre."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street Friday: Dow +592 to 50,774.94, S&P 500 +1.6% to 7,297.49, Nasdaq +2.3%; best week in three years per AP."
-   },
-   {
-    "lang": "en",
-    "story": "Brent near 90 dollars, up about 5% on the week; Saudi Jazan refinery hit, US strikes on Qeshm."
-   },
-   {
-    "lang": "en",
-    "story": "Premier League: Nottingham Forest 3-2 Chelsea, Gibbs-White twice."
-   },
-   {
-    "lang": "en",
-    "story": "Health: Congo Ebola outbreak above 11,500 cases and 5,600 deaths, 400 to 500 new cases weekly."
-   },
-   {
-    "lang": "fr",
-    "story": "Marches contre les violences sexistes et sexuelles ce samedi 28 novembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Grève de la fonction publique le 1er décembre ; syndicats reçus à Matignon le 11 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Macron veut un Congrès pour une règle d'or budgétaire ; Sécu en commission le 30 novembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Mayotte : trois adolescents tués en six jours ; Toulouse : 500 000 euros de dégâts à Jean-Jaurès."
-   }
-  ],
   "2026-11-29": [
    {
     "lang": "vi",
@@ -583,6 +525,60 @@
    {
     "lang": "fr",
     "story": "Lecornu annonce des mesures pour lycéens et étudiants lundi après-midi."
+   }
+  ],
+  "2026-12-08": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 7/12 giảm 1,75 điểm (-0,11%) còn 1.657,8; thanh khoản thấp, giằng co quanh đáy cũ tháng 7."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: giảm khoảng 1,4-1,8% phiên 7/12 (giá đóng cửa chính thức chưa xác nhận; 21.400 đồng ngày 4/12). Vàng SJC 133 - 137 triệu đồng/lượng, USD Vietcombank bán 26.230 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Bộ Công an họp báo 7/12: khởi tố 150 bị can trong 32 vụ án sai phạm quan trắc môi trường; Hội nghị Công an toàn quốc lần 82 khai mạc."
+   },
+   {
+    "lang": "vi",
+    "story": "Tổng Bí thư Tô Lâm tiếp Chủ tịch Quốc hội Singapore; Hà Nội và TP.HCM công bố cấu trúc đề kiểm tra chung lớp 5, 9, 12."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Ericsson and Orange Spain report first European live AI-native RAN trial (over 20 percent downlink gain); Starlink Mobile: FCC oppositions due 8 Dec, reports of Qualcomm and Samsung gear; Nokia private LTE-M network in the Netherlands."
+   },
+   {
+    "lang": "en",
+    "story": "Hormuz: Brent about 93 dollars, strait effectively closed; Iran says it could reopen within two days if US meets conditions."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: Zelensky in UK warns of Russian hybrid attacks; possible swap of over 1,000 prisoners this week; Kremlin sees no talks before year end."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street closes lower Monday, S&P 500 down about 1 percent, Fed decision and inflation data due this week."
+   },
+   {
+    "lang": "en",
+    "story": "Health: Rutgers study finds over one in five chatbot conversations touch on health."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu annonce 60 000 places supplémentaires dans le supérieur, bourses étendues à environ 100 000 étudiants et indexées, fonds lycéen doublé, classes de seconde à 28."
+   },
+   {
+    "lang": "fr",
+    "story": "Fage appelle à arrêter la mobilisation, Unef et Union étudiante la poursuivent."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget de la Sécu en nouvelle lecture : 49.3 possible mardi, censure au plus tôt vendredi 11 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Sénat : vote sur l'ensemble du budget de l'État mercredi ; délai de 70 jours expirant le 17 décembre."
    }
   ]
  }
