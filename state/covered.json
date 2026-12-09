@@ -1,72 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-29": [
-   {
-    "lang": "vi",
-    "story": "Tuần 23-27/11: VN-Index giảm khoảng 2,07%, tuần giảm thứ hai liên tiếp; phiên cuối tuần tăng 24,22 điểm lên 1.653,9, khối ngoại mua ròng khoảng 562 tỷ đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 29/11 đi ngang 131 - 136 triệu đồng/lượng; vàng thế giới khoảng 3.655 USD/ounce, tăng gần 3% trong tuần."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: phiên 27/11 tăng 2,54%, ước khoảng 20.150 đồng (từ mốc 19.650 ngày 26/11); thứ Bảy không giao dịch."
-   },
-   {
-    "lang": "vi",
-    "story": "Mưa lũ miền Trung: Quảng Ngãi lũ trên báo động 3, hơn 1.800 nhà ngập; đường sắt Bắc Nam ở Gia Lai bị cuốn trôi nền, tàu phải dừng."
-   },
-   {
-    "lang": "vi",
-    "story": "Dự báo đêm 28/11 đến sáng 30/11: mưa 200-400 mm, có nơi trên 500 mm từ Đà Nẵng đến Đắk Lắk."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Dell'Oro says Huawei, Ericsson and Nokia widened their lead in the 3Q 2026 mobile core market, up about 6 points combined; Ericsson's SEK 15 billion buyback continues."
-   },
-   {
-    "lang": "en",
-    "story": "Iran: US forces disabled a commercial ship allegedly trying to breach the blockade of Iranian ports; Saudi Arabia intercepts more Houthi missiles."
-   },
-   {
-    "lang": "en",
-    "story": "Gaza: Doctors Without Borders says two staff killed in Gaza City; Israeli security cabinet to meet on Trump's Gaza plan."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: nine children returned from occupied territory; electricity exports halted; reports North Korea paused military aid."
-   },
-   {
-    "lang": "en",
-    "story": "Ligue 1: PSG 2-0 Lorient, ninth straight win; Arsenal-Manchester City today."
-   },
-   {
-    "lang": "en",
-    "story": "Health: AI method finds hidden warning sign for sudden cardiac death in routine heart scans."
-   },
-   {
-    "lang": "fr",
-    "story": "Récession technique : le PIB recule de 0,2 % au troisième trimestre après une légère baisse au deuxième (Insee, 27 novembre)."
-   },
-   {
-    "lang": "fr",
-    "story": "Inflation provisoire à 2,9 % en novembre contre 3,4 % en octobre ; chiffre définitif le 11 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Roland Lescure parle d'une période difficile : choc énergétique, canicules, sécheresse, cycle électoral."
-   },
-   {
-    "lang": "fr",
-    "story": "Sécu : séance publique à l'Assemblée confirmée à partir du 7 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "PSG bat Lorient 2-0, neuvième victoire de rang."
-   }
-  ],
   "2026-11-30": [
    {
     "lang": "vi",
@@ -579,6 +513,72 @@
    {
     "lang": "fr",
     "story": "Sénat : vote sur l'ensemble du budget de l'État mercredi ; délai de 70 jours expirant le 17 décembre."
+   }
+  ],
+  "2026-12-09": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 8/12 giảm 14,84 điểm (-0,90%) còn 1.642,96, phiên giảm thứ hai liên tiếp; khối ngoại bán ròng khoảng 1.838 tỷ đồng, chủ yếu MCH."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: giá xác nhận gần nhất 21.100 đồng (7/12), phiên 8/12 giảm khoảng 1,18% theo một bản tin; khối ngoại mua ròng 11-19 tỷ. Vàng SJC 132,5 - 136,5 triệu đồng/lượng."
+   },
+   {
+    "lang": "vi",
+    "story": "Techcombank: khoản vay hợp vốn 1,45 tỷ USD, phát hành thêm 3.000 tỷ trái phiếu (tổng 52.500 tỷ năm 2026), ESOP giá 10.000 đồng/cổ phiếu."
+   },
+   {
+    "lang": "vi",
+    "story": "Tô Lâm dự Hội nghị Người Việt Nam ở nước ngoài toàn thế giới lần thứ 5; Tổng thống Tajikistan thăm Việt Nam 8-10/12."
+   },
+   {
+    "lang": "vi",
+    "story": "Hà Nội cắt 5.826 chỉ tiêu biên chế năm 2027; không khí lạnh về miền Bắc từ đêm 9/12, Hà Nội chỉ còn khoảng 22 độ ngày 10/12."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Telefónica Germany renews its Ericsson 5G core deal and ends Nokia's parallel cloud core; Ericsson executive team changes take effect 31 December."
+   },
+   {
+    "lang": "en",
+    "story": "Hormuz: LNG tanker hit by a projectile and set on fire; new US Treasury sanctions on Iran; Araghchi says war could resume at any moment."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: swap of over 1,000 prisoners possible before 14 December; Witkoff and Kushner speak with Ushakov."
+   },
+   {
+    "lang": "en",
+    "story": "Fed ends its December meeting today, quarter-point hike expected; Wall Street steadies after AI sell-off."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Barcelona 2-1 Man City, Slavia 5-3 Bayern, Villa 1-1 PSG; NBA Curry 47 as Warriors edge Pelicans 120-119."
+   },
+   {
+    "lang": "en",
+    "story": "Science: MIT satellite study links AI data centers to nitrogen oxide pollution."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu déclenche le 49.3 sur le budget de la Sécu ; PS et LFI déposent deux motions de censure, le RN n'a pas tranché."
+   },
+   {
+    "lang": "fr",
+    "story": "Yaël Braun-Pivet invite le député Raphaël Arnault à démissionner ; il conteste."
+   },
+   {
+    "lang": "fr",
+    "story": "Procès Bolloré (ports africains) devant le tribunal de Paris du 7 au 17 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Neige et verglas : une trentaine de départements concernés mercredi 9 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Ligue des champions : Aston Villa 1-1 PSG."
    }
   ]
  }
