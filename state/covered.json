@@ -1,68 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-11-30": [
-   {
-    "lang": "vi",
-    "story": "Tuần mới 30/11-4/12: các công ty chứng khoán kỳ vọng VN-Index đi ngang quanh 1.600-1.670 điểm; VCBS thấy nhịp hồi lên 1.680-1.690, mất 1.618 có thể lùi về 1.578-1.590."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 30/11 giữ 131 - 136 triệu đồng/lượng; tỷ giá trung tâm 25.687 đồng/USD; vàng thế giới quanh 3.680 USD/ounce."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa xác nhận gần nhất 26/11 ở 19.650 đồng (-5,07%); phiên 27/11 tăng khoảng 2,5%; Techcombank hoàn tất phát hành cổ phiếu trả cổ tức tỷ lệ 50%."
-   },
-   {
-    "lang": "vi",
-    "story": "Mưa lũ: đến 17h ngày 29/11, 5.536 nhà dân bị ngập tại Quảng Ngãi, Gia Lai, Đà Nẵng, Đắk Lắk; đường sắt Bắc Nam qua Gia Lai thông tuyến lại sau hơn một ngày bị sạt lở."
-   },
-   {
-    "lang": "vi",
-    "story": "Tổng Bí thư Tô Lâm yêu cầu xử lý triệt để vi phạm môi trường; Thủ tướng yêu cầu không đặt thêm điều kiện gây khó cho dân."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson supplies its compact 5G core to a Spanish military air-defense and counter-drone exercise; VodafoneThree tests Nokia AI-RAN on Nvidia GPUs."
-   },
-   {
-    "lang": "en",
-    "story": "Iran: army chief says Hormuz stays closed until US blockade is lifted; the rial breaks 3 million per dollar."
-   },
-   {
-    "lang": "en",
-    "story": "Gaza and Ukraine: Board of Peace briefs Trump on Gaza plan today; Trump and Rutte urge Russia not to expand the war."
-   },
-   {
-    "lang": "en",
-    "story": "Oil: Brent near 95 dollars, first weekly gain in November; OPEC+ set to keep output unchanged."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Arsenal 2-2 Manchester City; France beat South Africa 40-34 in the Nations Championship final; Spurs 126-105 Celtics, Wembanyama 40."
-   },
-   {
-    "lang": "en",
-    "story": "Science: Yale finds calorie restriction lowers an inflammation-linked immune protein; Mount Sinai finds a brake on nerve regrowth."
-   },
-   {
-    "lang": "fr",
-    "story": "Rugby : le XV de France bat l'Afrique du Sud 40-34 et remporte la première Nations Championship, essai de Théo Attissogbe après la sirène."
-   },
-   {
-    "lang": "fr",
-    "story": "Ligue 1 : Auxerre 0-2 Marseille (3e), Lyon 1-3 Monaco, Toulouse 3-2 Rennes."
-   },
-   {
-    "lang": "fr",
-    "story": "Grève du 1er décembre dans la fonction publique, rejointe par des syndicats du privé, lycéens et étudiants ; le Smic augmente de 1,6 % le 1er décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Épargne : les retraits sur certains livrets dépassent les dépôts ; 500 000 cartouches de protoxyde d'azote saisies."
-   }
-  ],
   "2026-12-01": [
    {
     "lang": "vi",
@@ -579,6 +517,48 @@
    {
     "lang": "fr",
     "story": "Ligue des champions : Aston Villa 1-1 PSG."
+   }
+  ],
+  "2026-12-10": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 9/12 bật tăng khoảng 29 điểm (+1,77%) lên gần 1.672 điểm, nhóm bất động sản dẫn dắt."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: giá xác nhận gần nhất 21.100 đồng (7/12); phiên 8/12 giảm khoảng 1,1%; chưa có báo giá đáng tin cậy cho phiên 9/12. Vàng SJC 132,5 - 136,5 triệu đồng/lượng."
+   },
+   {
+    "lang": "vi",
+    "story": "Techcombank phát hành thêm 3.000 tỷ đồng trái phiếu, tổng 52.500 tỷ đồng trong năm."
+   },
+   {
+    "lang": "en",
+    "story": "Fed raises rates a quarter point to 4.00-4.25 percent, 12-0 vote, signals two more hikes in 2027."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: SpaceX picks Qualcomm Dragonwing for US Starlink Mobile network (launch 2027); Nokia forecasts AI at 44 percent of network traffic by 2035."
+   },
+   {
+    "lang": "en",
+    "story": "Champions League: Arsenal 2-4 Real Madrid, Mbappé double; Madrid reach last 16."
+   },
+   {
+    "lang": "en",
+    "story": "Health: Johns Hopkins immunotherapy strategy in Cell Stem Cell; no best window for teen time-restricted eating."
+   },
+   {
+    "lang": "fr",
+    "story": "Deux motions de censure (118 signataires LFI-écologistes-GDR ; 60 députés PS) examinées vendredi 11 décembre ; d'autres le 14."
+   },
+   {
+    "lang": "fr",
+    "story": "Le RN vote contre le budget mais n'a pas arrêté sa position sur la censure."
+   },
+   {
+    "lang": "fr",
+    "story": "Déficit 2027 estimé à 5,1 % du PIB contre 5,4 % cette année, selon le gouvernement."
    }
   ]
  }
