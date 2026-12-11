@@ -1,72 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-01": [
-   {
-    "lang": "vi",
-    "story": "VN-Index 30/11 giảm 1,26 điểm (-0,08%) xuống 1.652,64; thanh khoản HOSE khoảng 10.772 tỷ đồng, thấp nhất khoảng 3 tháng; khối ngoại bán ròng khoảng 630 tỷ, VIC kéo chỉ số mất khoảng 8 điểm."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: tăng 0,99% phiên 30/11 từ giá tham chiếu 20.150 đồng (khoảng 20.350 đồng, tự tính); khối ngoại mua ròng khoảng 60,7 tỷ đồng, tự doanh cũng mua ròng."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 1/12: 131,2 - 135,7 triệu đồng/lượng; vàng thế giới khoảng 3.647 USD/ounce, giảm tháng thứ ba liên tiếp; Vietcombank bán USD 26.030 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Phó Thủ tướng Hồ Quốc Dũng họp 7 địa phương về mưa lũ: không thiệt hại về người, 5.536 nhà ngập, 1.412 hộ sơ tán; Đà Nẵng xin gần 1.400 tỷ đồng cho tái định cư; nhắc chuẩn bị El Niño 2027."
-   },
-   {
-    "lang": "vi",
-    "story": "Từ 1/12 có hiệu lực: Luật 23/2026/QH16 (Ngân hàng Nhà nước, phòng chống rửa tiền, tổ chức tín dụng), Thông tư 57 của NHNN, Thông tư 89 kiểm tra trên máy tính, Nghị định 370 và 386."
-   },
-   {
-    "lang": "en",
-    "story": "Telecom: November Mobility Report puts 6G at 590 million lines by 2032, first launches 2030; Viettel starts selling Starlink satellite internet; Huawei touts OSCAR efficiency gain."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street Monday: Nasdaq +1.45%, S&P 500 +0.65% to 7,344.73, Dow +0.1%; November worst for S&P and Nasdaq since 2008; Fed hike odds near 99 percent for December 9, jobs report Friday."
-   },
-   {
-    "lang": "en",
-    "story": "Reports of Tesla-SpaceX merger talks; Anthropic shares up almost 16 percent."
-   },
-   {
-    "lang": "en",
-    "story": "Apple signs deals with 20+ publishers; Google adds search-training opt-out; Nvidia overhauls compliance before Huang's House testimony; DeepSeek releases V4 preview."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: weekend air strikes kill six, Russia hits energy grid; Iran says indirect talks stalled but Hormuz offer stands."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Tottenham beat Sunderland 2-0 (Maddison two), Newcastle beat Brighton 1-0, Como beat Juventus 3-0, Everton and Liverpool draw 1-1; Raiders beat Browns 16-13, Watson leg injury."
-   },
-   {
-    "lang": "en",
-    "story": "Science: Nature Water study finds irregular tap water raises child diarrhea risk 47 percent; protein SHP blocks cartilage-destroying enzymes; Cornell reports B12 role in cell energy."
-   },
-   {
-    "lang": "fr",
-    "story": "Financement libyen : la cour d'appel condamne Nicolas Sarkozy à cinq ans de prison ferme pour association de malfaiteurs, sans mandat de dépôt ; pourvoi en cassation annoncé."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget 2027 : le Sénat adopte la partie recettes (194 voix contre 119), déficit prévu à 5,1 % ; examen des dépenses jusqu'au 9 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Grève du 1er décembre dans la fonction publique (huit syndicats, environ 150 manifestations), sans appel national SNCF ni RATP."
-   },
-   {
-    "lang": "fr",
-    "story": "CAC 40 : 8 150 points (-0,07 %), +2,27 % sur novembre ; Stellantis -4,3 % après HSBC ; gaz +5,8 % et Free Mobile absorbée par Free au 1er décembre."
-   }
-  ],
   "2026-12-02": [
    {
     "lang": "vi",
@@ -559,6 +493,64 @@
    {
     "lang": "fr",
     "story": "Déficit 2027 estimé à 5,1 % du PIB contre 5,4 % cette année, selon le gouvernement."
+   }
+  ],
+  "2026-12-11": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 10/12 đóng cửa 1.672,03 điểm (+0,05), thanh khoản hơn 10.500 tỷ đồng, khối ngoại bán ròng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: 21.050 đồng phiên 10/12, đi ngang so với tham chiếu (số liệu Vietstock, chưa đối soát HOSE). Vàng SJC 132,5 - 136,5 triệu đồng/lượng."
+   },
+   {
+    "lang": "vi",
+    "story": "Techcombank nâng hạn mức tín dụng Eurowindow lên 1.300 tỷ đồng và duyệt bảo lãnh 20 tỷ đồng cho MobiFone Payment."
+   },
+   {
+    "lang": "vi",
+    "story": "Không khí lạnh: Hà Nội 17-19 độ, vùng núi dưới 15 độ, rét kéo dài đến cuối tuần sau."
+   },
+   {
+    "lang": "vi",
+    "story": "HĐND Hà Nội bế mạc kỳ họp thứ tám; cầu vượt sông Hồng đẩy nhanh trước APEC 2027."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street sell-off: S&P 500 -2.9% to 7,046.57, Nasdaq -3%, Dow -1,587 points on 3.7 percent inflation and AI funding worries."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Handelsbanken reportedly ranks Nokia above Ericsson; Ericsson AI scheduler trial on T-Mobile shows about 10 percent spectral efficiency gain; Nokia and SK Telecom RAN digital twin; Nokia AI-RAN lifts Elisa uplink 13 percent."
+   },
+   {
+    "lang": "en",
+    "story": "Israel: Eisenkot minority government faces Knesset confidence vote by Monday."
+   },
+   {
+    "lang": "en",
+    "story": "Champions League: Liverpool 1-2 Porto, Dortmund 2-1 Inter; NBA Cup final set for Spurs vs Celtics."
+   },
+   {
+    "lang": "en",
+    "story": "Science: experimental drug keeps mice slim on a high-fat, high-sugar diet."
+   },
+   {
+    "lang": "fr",
+    "story": "Deux motions de censure (gauche, PS) examinées ce vendredi à 9 h ; le RN ne les votera pas mais menace d'une motion sur les retraites."
+   },
+   {
+    "lang": "fr",
+    "story": "Le Sénat adopte le budget 2027 de l'État par 188 voix contre 123 ; adoption définitive visée le 18 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu veut 3 à 4 milliards d'euros d'économies supplémentaires via les amendements sénatoriaux."
+   },
+   {
+    "lang": "fr",
+    "story": "Ligue des champions : Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille."
    }
   ]
  }
