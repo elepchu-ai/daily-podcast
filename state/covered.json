@@ -1,60 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-02": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 1/12 tăng 23,43 điểm (+1,42%) lên 1.676,07; HOSE khoảng 12.753 tỷ đồng, khối ngoại bán ròng khoảng 250 tỷ; kháng cự 1.700 điểm."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: phiên sáng 1/12 tăng 5,16% lên 21.400 đồng (tham chiếu 20.350), có lúc chạm 21.750; chưa có giá đóng cửa xác nhận."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 2/12: khoảng 130,8 - 135,3 triệu đồng/lượng, giảm; vàng thế giới quanh 3.600-3.660 USD/ounce."
-   },
-   {
-    "lang": "vi",
-    "story": "Tổng Bí thư Tô Lâm kêu gọi Phú Quốc thành mô hình đô thị đảo trước APEC 2027."
-   },
-   {
-    "lang": "vi",
-    "story": "Từ 5/12 chuyên gia công nghệ nước ngoài, gồm AI, được miễn giấy phép lao động; sạt lở cắt đường sắt Bắc Nam, trung chuyển khoảng 2.000 hành khách."
-   },
-   {
-    "lang": "en",
-    "story": "Telecom: Nokia +3.7% after multi-year Utility Connect 450 MHz deal in the Netherlands; Rakuten Mobile picks Samsung for next 5G phase; Telecom Argentina cleared to take control of Telefónica Móviles Argentina."
-   },
-   {
-    "lang": "en",
-    "story": "US stocks rebound Tuesday after the worst November since 2008: Nasdaq closes near 24,800, Dow near 50,935; dollar slips from a 20-month high while Treasury yields keep rising."
-   },
-   {
-    "lang": "en",
-    "story": "Iran: Ghalibaf says Hormuz stays shut until US blockade lifts; Iran claims three tankers hit mines, US denies; Iran welcomes Russian Hormuz proposal."
-   },
-   {
-    "lang": "en",
-    "story": "Sport results: Coventry beat Ipswich 2-0 in the Championship; Panthers beat Buccaneers 38-20 on Monday night football; South Africa won the first ODI against Bangladesh."
-   },
-   {
-    "lang": "en",
-    "story": "Science: Viagra may block cancer spread by cutting cholesterol supply to tumor cells."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget : Lecornu prêt à engager la responsabilité du gouvernement, texte voulu avant Noël, déficit visé à 5 % en 2027, croissance sous 1 %."
-   },
-   {
-    "lang": "fr",
-    "story": "Conseil d'État saisi d'un texte rectificatif en cas d'échec."
-   },
-   {
-    "lang": "fr",
-    "story": "QAG : Lecornu répond à Panot que la majorité pénale suivrait le vote à 16 ans."
-   }
-  ],
   "2026-12-03": [
    {
     "lang": "vi",
@@ -551,6 +497,64 @@
    {
     "lang": "fr",
     "story": "Ligue des champions : Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille."
+   }
+  ],
+  "2026-12-12": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 11/12 giảm 11,93 điểm (-0,7%) còn 1.660,1; thanh khoản HOSE hơn 7.960 tỷ đồng, khối ngoại bán ròng khoảng 734 tỷ."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa 20.800 đồng phiên 11/12 (khoảng -250 đồng so với 21.050), khối ngoại bán ròng khoảng 9,5 tỷ. Techcombank mua lại trước hạn lô TCB12525 trị giá 2.000 tỷ đồng ngày 10/12. Vàng SJC 131,3 - 135,3 triệu đồng/lượng, giảm 1,2 triệu."
+   },
+   {
+    "lang": "vi",
+    "story": "Triển lãm Quốc phòng quốc tế Việt Nam 10-13/12 tại Gia Lâm; Viettel giới thiệu tên lửa Cổ Loa; Thủ tướng tiếp Phó Thủ tướng Nga Chernyshenko."
+   },
+   {
+    "lang": "vi",
+    "story": "Thủ tướng yêu cầu tháng 12 tăng tốc, giải ngân 100% vốn đầu tư công; sân bay Cà Mau mở lại từ 24/12."
+   },
+   {
+    "lang": "vi",
+    "story": "12/12 là Ngày Thương mại điện tử quốc gia; miền Bắc có mưa rào, dông rải rác đêm 11 rạng 12/12."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Ericsson says its AI-in-RAN software runs on more than 60,000 commercial 5G sites; FCC proposes auctioning 275 MHz of the 7 GHz band for 6G; Nokia, Nvidia and T-Mobile run physical-AI edge trial at a Los Angeles stadium."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street Friday: S&P 500 +0.28% to 7,066.17, Nasdaq +1.09%, Dow -0.31%; Broadcom up nearly 9%."
+   },
+   {
+    "lang": "en",
+    "story": "Israel: Knesset approves Eisenkot minority government 58-50; he is sworn in as prime minister."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: Kyiv car bomb kills a brigadier general; Zaporizhzhia bus strikes kill at least 25; Trump says Putin agreed to holiday ceasefires."
+   },
+   {
+    "lang": "en",
+    "story": "Science: Rutgers links air pollution to a large share of tuberculosis cases; French study finds one in eight women with lasting pain after vaginal delivery."
+   },
+   {
+    "lang": "fr",
+    "story": "L'Assemblée rejette les deux motions de censure de gauche ; Lecornu déclenche aussitôt un nouveau 49.3 sur la deuxième partie du budget de la Sécu."
+   },
+   {
+    "lang": "fr",
+    "story": "Le RN renonce à déposer sa propre motion ; nouvelles motions attendues la semaine du 14 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Gilles Delignac condamné à 20 ans de prison ; adolescent de 16 ans tué par balles à Saint-Nazaire."
+   },
+   {
+    "lang": "fr",
+    "story": "Hommage national à Ginette Kolinka la semaine prochaine ; Miss France 2027 ce soir sur TF1."
    }
   ]
  }
