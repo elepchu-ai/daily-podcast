@@ -1,48 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-03": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 2/12 giảm 6,33 điểm (-0,38%) còn 1.669,74; 189 mã giảm, 115 mã tăng; khối ngoại bán ròng; hỗ trợ 1.665-1.675, kháng cự 1.700."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: chưa có giá đóng cửa 2/12 được xác minh; cùng VCB, VPB gây áp lực lên chỉ số; mốc xác nhận gần nhất 26/11 là 19.650 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Techcombank huy động khoản vay hợp vốn quốc tế khoảng 1,45 tỷ USD từ 28 định chế, kỳ hạn 3-4 năm, vượt hơn 45% mục tiêu ban đầu."
-   },
-   {
-    "lang": "en",
-    "story": "Telecom: EIB invests 433 million euros in Vodacom networks across five African countries, using Ericsson and Nokia equipment."
-   },
-   {
-    "lang": "en",
-    "story": "Iran: Trump says the US no longer seeks a deal; more tanker mine strikes reported in Hormuz; Brent above 96 dollars."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Russian strikes kill five and damage a key bridge; Kharkiv bus station strike kills at least six; Rubio warns of wider war."
-   },
-   {
-    "lang": "en",
-    "story": "Markets: chip stocks lead Tuesday, 10-year Treasury yield above 5 percent."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget : Lecornu évoque le 49.3 en Conseil des ministres mais privilégie un vote ; le RN annonce qu'il ne votera pas le budget."
-   },
-   {
-    "lang": "fr",
-    "story": "Hausse du prix du gaz : des familles inquiètes."
-   },
-   {
-    "lang": "fr",
-    "story": "Le 40e Téléthon les 4 et 5 décembre ; natation en petit bassin à Pékin jusqu'au 6 décembre sur France 3."
-   }
-  ],
   "2026-12-04": [
    {
     "lang": "vi",
@@ -555,6 +513,60 @@
    {
     "lang": "fr",
     "story": "Hommage national à Ginette Kolinka la semaine prochaine ; Miss France 2027 ce soir sur TF1."
+   }
+  ],
+  "2026-12-13": [
+   {
+    "lang": "vi",
+    "story": "VN-Index khép tuần 7-11/12 ở 1.660,10 điểm, chỉ tăng 0,55 điểm; khối ngoại bán ròng khoảng 2.200 tỷ đồng cả tuần."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: giá đóng cửa xác nhận gần nhất 20.800 đồng (11/12); thứ Bảy 12/12 không giao dịch."
+   },
+   {
+    "lang": "vi",
+    "story": "Tô Lâm thăm Hoa Kỳ 12-15/12, dự G20 tại Miami ngày 14-15/12 theo lời mời của Tổng thống Trump."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: no new Ericsson item; Telia Finland ends talks with 315 positions cut from 1 January 2027; Hutchison Hong Kong completes 5G in new road tunnels."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street week: S&P 500 -3.2% for the week to 7,066.17, worst start to December since 2018, per Barron's."
+   },
+   {
+    "lang": "en",
+    "story": "France's UN ambassador: Iran has no right to control or toll Hormuz."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine says a Taganrog strike destroyed most of a Russian drone factory (Ukrainian claim)."
+   },
+   {
+    "lang": "en",
+    "story": "RSF: 35 journalists killed in the year to 1 December, lowest in 20 years."
+   },
+   {
+    "lang": "en",
+    "story": "Premier League Saturday: Man City 3-3 Chelsea, Liverpool 0-0 Leeds, Fulham 0-2 Brentford, Ipswich 0-3 Newcastle."
+   },
+   {
+    "lang": "en",
+    "story": "Science: Michigan study finds intermittent fasting reversed diabetes in mice; Penn AI study of online posts on unapproved weight-loss drugs finds side effects differing from trials."
+   },
+   {
+    "lang": "fr",
+    "story": "Miss France 2027: Shana Mendes (Miss Nord-Pas-de-Calais, 19) couronnée sur TF1 samedi."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget : nouvelles motions de censure attendues cette semaine ; adoption définitive du budget de l'État visée le 18 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "L'ambassadeur de France à l'ONU : l'Iran n'a pas le droit de contrôler Ormuz."
    }
   ]
  }
