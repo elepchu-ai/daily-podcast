@@ -1,68 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-04": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 3/12 giảm 20 điểm (-1,2%) còn 1.649,74; 74 mã tăng, 234 mã giảm; khối ngoại bán ròng khoảng 976 tỷ đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: giảm khoảng 0,9% phiên 3/12, khối ngoại mua ròng khoảng 37 tỷ đồng; mốc đóng cửa xác nhận gần nhất 26/11 là 19.650 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Vàng SJC sáng 4/12: 132 - 136 triệu đồng/lượng; vàng thế giới trên 3.700 USD/ounce; USD Vietcombank 26.490 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Miền Trung mưa lớn từ nam Quảng Trị đến Quảng Ngãi, có nơi trên 120 mm, cảnh báo lũ quét, sạt lở."
-   },
-   {
-    "lang": "vi",
-    "story": "Kỳ điều hành chiều 4/12: dự báo giá xăng tăng, dầu giảm; khánh thành bệnh viện hữu nghị Lào - Việt Nam tại Hủa Phăn."
-   },
-   {
-    "lang": "en",
-    "story": "Telecom: report says Ericsson trims 5G traffic outlook, pitches software upgrade for AI-RAN; Verizon and Ericsson prepare AI RAN automation rollout; Nokia CFO sees flat market."
-   },
-   {
-    "lang": "en",
-    "story": "Telecom: Huawei wins four Glotel awards; AI-RAN silicon edge over Ericsson and Nokia."
-   },
-   {
-    "lang": "en",
-    "story": "Hormuz: NYT says at least 15 ships hit since mid-November; Pentagon disputes; IRGC says tanker hit a mine."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Germany summons Russian ambassador after strike damaged its Kyiv embassy."
-   },
-   {
-    "lang": "en",
-    "story": "Markets: Nasdaq +0.3%, S&P 500 about 7,406, Dow ends seven-day streak; bitcoin falls to about 50,861; Nvidia's Huang testifies in the Senate."
-   },
-   {
-    "lang": "en",
-    "story": "Sport and science: Doncic 45-point triple-double; ultra-processed food meta-analysis of 51 studies."
-   },
-   {
-    "lang": "fr",
-    "story": "Marchand bat le record de France du 200 m papillon en petit bassin (1'49\"31), record d'Esposito de 2002."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget : Lecornu se prépare au 49.3 (Figaro), Sénat le 9 décembre, recours possible vers le 7-8."
-   },
-   {
-    "lang": "fr",
-    "story": "Macron annonce trois nouveaux projets de petits réacteurs modulaires pour les cinq ans de France 2030."
-   },
-   {
-    "lang": "fr",
-    "story": "Levée du blocage de l'A20 par la Coordination rurale du Lot après trois jours."
-   }
-  ],
   "2026-12-05": [
    {
     "lang": "vi",
@@ -567,6 +505,80 @@
    {
     "lang": "fr",
     "story": "L'ambassadeur de France à l'ONU : l'Iran n'a pas le droit de contrôler Ormuz."
+   }
+  ],
+  "2026-12-14": [
+   {
+    "lang": "vi",
+    "story": "Thứ Hai 14/12, phiên đầu tuần chưa mở; Yuanta khuyên thận trọng, hỗ trợ 1.650 điểm, kháng cự 1.680-1.690. Vàng SJC 132 - 136 triệu đồng/lượng, gần như không đổi."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa phiên 11/12 quanh 20.800 - 21.000 đồng tùy nguồn; TCBS dự báo tín dụng 2026 tăng trên 16%, cao hơn định hướng 15% của NHNN."
+   },
+   {
+    "lang": "vi",
+    "story": "Việt Nam - Mỹ dự kiến ký thỏa thuận thương mại tại G20 ngày 14/12: thuế hàng công nghiệp Mỹ về 0%, bỏ thuế gần như toàn bộ nông sản Mỹ (theo USTR Greer)."
+   },
+   {
+    "lang": "vi",
+    "story": "Đấu giá thành công 3.790 căn hộ tái định cư Thủ Thiêm với hơn 18.313 tỷ đồng, lần bán thứ năm, chỉ hai doanh nghiệp tham gia."
+   },
+   {
+    "lang": "vi",
+    "story": "Thương mại Việt Nam - Ấn Độ 10 tháng đạt 17,1 tỷ USD (+27,4%); Giải Siêu trí nhớ thế giới tại TP.HCM bế mạc, có kỷ lục mới; không khí lạnh ở Đông Bắc Bộ đến hết 15/12."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Swisscom keeps Ericsson as sole Swiss supplier while Fastweb picks it for Italy; Ericsson's pre-standard 6G testbed in Kista hands a device over on 400 MHz of cmWave spectrum; Telefónica Germany ends its Nokia core experiment."
+   },
+   {
+    "lang": "en",
+    "story": "Serbia: Prva Iskra explosives plant blasts kill at least 13, over 1,700 injured; sabotage not ruled out."
+   },
+   {
+    "lang": "en",
+    "story": "Belgium: PM De Wever resigns over a 10 billion euro deficit-cutting deadlock."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine: Kremlin says Putin proposes big prisoner swap on 15-16 December; Pope Leo names seven new cardinals for 22 February."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Celtics beat Spurs 94-84 in the NBA Cup final, Tatum named MVP."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Premier League Sunday, Arsenal 4-1 Bournemouth, Coventry 0-6 Aston Villa; Italy beat Spain 3-1 to win the U-17 World Cup."
+   },
+   {
+    "lang": "en",
+    "story": "Science and health: Genmab phase 3 trial of epcoritamab in lymphoma met its main goal; NIH and Novo Nordisk to study semaglutide for long COVID."
+   },
+   {
+    "lang": "fr",
+    "story": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d'inéligibilité sans exécution immédiate."
+   },
+   {
+    "lang": "fr",
+    "story": "David Lisnard réunit environ 15 000 personnes à Chassieu pour son premier grand meeting de campagne."
+   },
+   {
+    "lang": "fr",
+    "story": "Grève sur le RER A et les lignes L et J depuis Saint-Lazare contre le transfert de personnels lié à la concurrence."
+   },
+   {
+    "lang": "fr",
+    "story": "Six adolescents arrêtés pour violence commandée sur Snapchat, Mbappé sur une liste de cibles ; Valentin, 22 ans, tué à Nîmes : marche non autorisée, deux suspects détenus."
+   },
+   {
+    "lang": "fr",
+    "story": "Le pape nomme Mgr Laurent Ulrich cardinal (consistoire du 22 février)."
+   },
+   {
+    "lang": "fr",
+    "story": "Football : France battue 1-0 par le Sénégal pour la troisième place du Mondial U17 ; décès de Jean-Louis Calméjane à 76 ans."
    }
   ]
  }
