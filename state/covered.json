@@ -1,64 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-05": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 4/12 tăng 9,81 điểm (+0,59%) lên 1.659,55; thanh khoản HOSE hơn 9.100 tỷ đồng, khối ngoại quay lại mua ròng; tuần tăng gần 6 điểm, chấm dứt hai tuần giảm."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: tăng khoảng 1,9% phiên 4/12 lên quanh 21.400 đồng; khối ngoại mua ròng khoảng 94,7 tỷ đồng, đóng góp khoảng 0,88 điểm cho chỉ số."
-   },
-   {
-    "lang": "vi",
-    "story": "Cục Thuế mở luồng xanh hỗ trợ kiều bào lo bị tạm hoãn xuất cảnh vì nợ thuế; Chính phủ lập 3 tổ công tác về vị trí việc làm."
-   },
-   {
-    "lang": "vi",
-    "story": "Sản xuất công nghiệp 11 tháng tăng khoảng 13%; hơn 261 nghìn doanh nghiệp mới, giảm 5,1%; khách quốc tế 21,56 triệu lượt."
-   },
-   {
-    "lang": "vi",
-    "story": "VinFuture lần thứ 6 công bố công trình đoạt giải tối 4/12; cháy lớn tại KCN Quang Minh, Hà Nội; miền Bắc nóng bất thường, El Niño mạnh."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson: may transfer up to 3.5 million Class B treasury shares from 30 November; bought back nearly 1 million shares in the week to 27 November."
-   },
-   {
-    "lang": "en",
-    "story": "Telecom: AT&T asks FCC to scrutinize SpaceX's 8 billion dollar Starlink Mobile spectrum purchase; T-Mobile AI-RAN trial with Nokia and Nvidia; Nokia threat report; Qualcomm AI coprocessor."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street falls Friday: US payrolls down about 6,000 vs 86,000 expected, OpenAI revenue below expectations, Nvidia and AMD slide."
-   },
-   {
-    "lang": "en",
-    "story": "Hormuz: Iran says no exceptions to its conditions for reopening; Brent slips below 94 dollars."
-   },
-   {
-    "lang": "en",
-    "story": "Sport and science: Chiefs 17-10 Rams, Heat 125-121 Wizards, Man City 2-0 Leeds; 25-year study on opening blocked arteries; vitamin D and sleep study."
-   },
-   {
-    "lang": "fr",
-    "story": "Hommage national aux victimes de l'attentat raciste de Trappes et La Verrière aux Invalides, présidé par Lecornu ; polémique CNews et RN."
-   },
-   {
-    "lang": "fr",
-    "story": "Présidentielle 2027 : Bardella en Guadeloupe, Roussel envisage une candidature ; des préfets n'excluent pas de démissionner en cas de victoire du RN."
-   },
-   {
-    "lang": "fr",
-    "story": "Les centres antipoison débordés par des conseils d'IA ; arrêt de la 2G le 15 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "PSG gagne 2-0 à Toulouse en Ligue 1 ; 40e Téléthon en direct, objectif record ; le comité UNESCO de Xiamen examine le dossier du zellige."
-   }
-  ],
   "2026-12-06": [
    {
     "lang": "vi",
@@ -579,6 +521,72 @@
    {
     "lang": "fr",
     "story": "Football : France battue 1-0 par le Sénégal pour la troisième place du Mondial U17 ; décès de Jean-Louis Calméjane à 76 ans."
+   }
+  ],
+  "2026-12-15": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 14/12 đóng cửa 1.662,02 điểm (+1,92; +0,12%), thanh khoản HOSE hơn 12.700 tỷ đồng, khối ngoại bán ròng khoảng 400 tỷ đồng, HDB bị bán gần 700 tỷ; vàng SJC 131,5 - 135,5 triệu đồng/lượng, USD Vietcombank bán ra khoảng 26.180 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa xác nhận gần nhất 21.000 đồng (11/12); sáng 14/12 giao dịch quanh 20.950 đồng (-50 đồng, -0,24%); ngày 10/12 mua lại trước hạn 2.000 tỷ đồng trái phiếu TCB12525."
+   },
+   {
+    "lang": "vi",
+    "story": "Việt Nam - Mỹ ký xong Tuyên bố chung: Tổng Bí thư Tô Lâm gặp Tổng thống Trump bên lề G20 Miami, kết thúc đàm phán Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng tại G20 Miami."
+   },
+   {
+    "lang": "vi",
+    "story": "Triển lãm Quốc phòng quốc tế Việt Nam 2026: 23 hợp đồng, khoảng 1,04 tỷ USD; hơn 380.000 xe mua bán chưa sang tên đổi chủ."
+   },
+   {
+    "lang": "vi",
+    "story": "Thông tư 101/2026 mở đường dạy tiếng Anh từ lớp 1; Bắc Bộ rét, đợt lạnh mạnh hơn dự báo cuối tuần."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Vodafone Oman signs a five-year Ericsson managed services renewal; Sean Cryan to head EMEA in January; SpaceX calls AT&T's objections a conspiracy while the FCC floats light licensing."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street reverses: S&P 500 down 1.15 percent to 6,984.58; Oracle beats on revenue but guides to negative free cash flow and about 40 billion dollars of new financing."
+   },
+   {
+    "lang": "en",
+    "story": "Bristol Myers Squibb falls about 9 percent after milvexian fails a phase 3 stroke trial."
+   },
+   {
+    "lang": "en",
+    "story": "G20 Miami: Putin by video, Zelensky not invited, Trump says Putin agreed to another truce; Iran says a sixth tanker hit a mine in Hormuz."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Hull City 2-0 Tottenham; Spurs beat Clippers 111-106 in overtime, Wembanyama 46 points; Celtics 115-105 Nets."
+   },
+   {
+    "lang": "en",
+    "story": "Science: urolithin A improves heart function in animal models (King's College London); Stanford team finds two gut molecules linked to brain aging."
+   },
+   {
+    "lang": "fr",
+    "story": "Quatre motions de censure rejetées, aucun vote RN; Lecornu engage un nouveau 49.3 sur les dépenses de l'État du budget 2027."
+   },
+   {
+    "lang": "fr",
+    "story": "Attal maintient sa candidature sans se rallier à Philippe; Le Pen à La Réunion après Mayotte."
+   },
+   {
+    "lang": "fr",
+    "story": "Titres-restaurant pour les courses alimentaires: accord entre députés et sénateurs."
+   },
+   {
+    "lang": "fr",
+    "story": "Grève ADP maintenue du 17 au 20 décembre à Roissy et Orly, les pilotes d'Air France lèvent leur préavis."
+   },
+   {
+    "lang": "fr",
+    "story": "Ligue 1: Lyon 1-2 Marseille (doublé de Gouiri), Rennes 4-2 Monaco, Lorient 2-0 Lille."
    }
   ]
  }
