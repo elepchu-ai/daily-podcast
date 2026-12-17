@@ -1,64 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-07": [
-   {
-    "lang": "vi",
-    "story": "Giá vàng SJC sáng 7/12: 134 - 138 triệu đồng/lượng, đứng yên so với Chủ nhật; vàng thế giới quanh 3.794 USD/ounce."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: phiên 4/12 đóng cửa 21.400 đồng; cả tuần khối ngoại mua ròng 5 phiên, tổng khoảng 346 tỷ đồng; lợi nhuận sau thuế quý 3 khoảng 8.337 tỷ đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Miền Bắc nắng nóng hiếm gặp tháng 12 (Hà Nội 31-32 độ), kéo dài đến khoảng 8/12; El Nino mạnh, ít không khí lạnh hơn thường lệ."
-   },
-   {
-    "lang": "vi",
-    "story": "Thủ tướng Séc Andrej Babis thăm chính thức Việt Nam, đi dạo phố cổ Hà Nội chiều 6/12."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson forecasts 590 million 6G subscriptions by 2032; ERIC down 1.2 percent on the week, BNP lifts target to SEK 100; FCC accepts SpaceX-Grain 800 MHz filings, comments due 8 Dec; Qualcomm to unveil AI coprocessor at MWC 2027."
-   },
-   {
-    "lang": "en",
-    "story": "Hormuz: IRGC and Iran's army say tankers hit mines Sunday; UKMTO reports three vessels struck."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Kyiv missile attack kills at least two; Europe and Ukraine ask Moscow to name a date for talks, Peskov dismissive."
-   },
-   {
-    "lang": "en",
-    "story": "Markets: Nvidia down 7.8 percent and Nasdaq down 2.37 percent Friday; Broadcom reports Wednesday."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Verstappen wins Abu Dhabi, Antonelli world champion; Newcastle 2-1 Man United; Brentford 1-1 Arsenal."
-   },
-   {
-    "lang": "en",
-    "story": "Health: Imperial College trial of immune-based HIV treatment lets patients stop daily medication."
-   },
-   {
-    "lang": "fr",
-    "story": "Bilan du week-end du 40e Téléthon : 83 819 032 euros promis, contre 83,5 millions l'an dernier ; appels aux dons jusqu'au 11 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Ligue 1 : OM 1-0 Nice (Højbjerg, 90+4), Rennes 4-3 Brest."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget de la Sécu de retour à l'Assemblée, 49.3 possible ; Sénat sur le budget de l'État mercredi."
-   },
-   {
-    "lang": "fr",
-    "story": "Lecornu annonce des mesures pour lycéens et étudiants lundi après-midi."
-   }
-  ],
   "2026-12-08": [
    {
     "lang": "vi",
@@ -595,6 +537,72 @@
    {
     "lang": "fr",
     "story": "Prime de Noël versée à 2,3 millions de foyers ; Sibyle Veil contre la privatisation de l'audiovisuel public."
+   }
+  ],
+  "2026-12-17": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 16/12 đóng cửa 1.657,60 điểm (-1,58; -0,1%), thanh khoản giảm 22% còn khoảng 11.960 tỷ đồng; SJC đi ngang 131,5 - 135,5 triệu đồng/lượng, tỷ giá trung tâm kỷ lục 25.707 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa 16/12 ở 20.750 đồng (-250 đồng, -1,2%); Techcombank phân phối gần 99% ESOP giá 10.000 đồng, thu gần 296,5 tỷ đồng, vốn điều lệ dự kiến khoảng 106.593 tỷ đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Việt - Mỹ ký tuyên bố chung kết thúc đàm phán thương mại đối ứng; Thủ tướng nói thuế thấp hơn nhiều mức từng công bố."
+   },
+   {
+    "lang": "vi",
+    "story": "Cục CSGT soạn nghị định thay Nghị định 168: một số lỗi nhẹ chỉ cảnh cáo; Bộ GD&ĐT xem xét điều chỉnh các môn tích hợp."
+   },
+   {
+    "lang": "vi",
+    "story": "Cháy khu du lịch Đại Nam làm một quản lý tử vong; Bắc Bộ rét, đợt lạnh rất mạnh từ đêm 19/12."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: du signs a 6G roadmap MoU with Ericsson at GITEX; leadership reshuffle puts Sean Cryan over EMEA and Patrick Johansson over Asia-Pacific; FCC vote today on 275 MHz at 7 GHz; Huawei heads for record sales."
+   },
+   {
+    "lang": "en",
+    "story": "ECB and Bank of England decide on rates today, Bank of Japan Friday; hikes widely expected."
+   },
+   {
+    "lang": "en",
+    "story": "Iran says it has begun operations to break the US blockade; CENTCOM says 163 vessels redirected."
+   },
+   {
+    "lang": "en",
+    "story": "Kushner and Witkoff in Belarus for day two of the prisoner swap; Lee Jae Myung to meet Trump Friday; India coal mine blast toll 18."
+   },
+   {
+    "lang": "en",
+    "story": "OpenAI launches Skydive voice agent; Google makes Gemini computer use free in four countries."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Crystal Palace 1-0 Sunderland, Liverpool 4-2 Bournemouth in Carabao Cup; PSG 2-0 Sundowns in Intercontinental Cup. Science: Stanford finds two gut molecules affecting brain function rise with age."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu déclenche deux derniers 49.3 sur les budgets de l'État et de la Sécu, adoption attendue vendredi ; Larcher dénonce une rupture de confiance."
+   },
+   {
+    "lang": "fr",
+    "story": "Cour de cassation refuse de transmettre la QPC de Marine Le Pen ; audience au fond maintenue au 4 mars 2027."
+   },
+   {
+    "lang": "fr",
+    "story": "Hommage à Ginette Kolinka : Macron appelle le RN à la décence."
+   },
+   {
+    "lang": "fr",
+    "story": "CAC 40 -1,37 % à 8.012,95 ; Vinci prêt à saisir la justice sur la taxe autoroutes ; Ninkasi sort de la sauvegarde."
+   },
+   {
+    "lang": "fr",
+    "story": "Incendie du port Saint-Pierre à Hyères : quatre bateaux détruits, piste accidentelle."
    }
   ]
  }
