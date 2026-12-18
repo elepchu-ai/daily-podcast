@@ -1,60 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-08": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 7/12 giảm 1,75 điểm (-0,11%) còn 1.657,8; thanh khoản thấp, giằng co quanh đáy cũ tháng 7."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: giảm khoảng 1,4-1,8% phiên 7/12 (giá đóng cửa chính thức chưa xác nhận; 21.400 đồng ngày 4/12). Vàng SJC 133 - 137 triệu đồng/lượng, USD Vietcombank bán 26.230 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Bộ Công an họp báo 7/12: khởi tố 150 bị can trong 32 vụ án sai phạm quan trắc môi trường; Hội nghị Công an toàn quốc lần 82 khai mạc."
-   },
-   {
-    "lang": "vi",
-    "story": "Tổng Bí thư Tô Lâm tiếp Chủ tịch Quốc hội Singapore; Hà Nội và TP.HCM công bố cấu trúc đề kiểm tra chung lớp 5, 9, 12."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson and Orange Spain report first European live AI-native RAN trial (over 20 percent downlink gain); Starlink Mobile: FCC oppositions due 8 Dec, reports of Qualcomm and Samsung gear; Nokia private LTE-M network in the Netherlands."
-   },
-   {
-    "lang": "en",
-    "story": "Hormuz: Brent about 93 dollars, strait effectively closed; Iran says it could reopen within two days if US meets conditions."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Zelensky in UK warns of Russian hybrid attacks; possible swap of over 1,000 prisoners this week; Kremlin sees no talks before year end."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street closes lower Monday, S&P 500 down about 1 percent, Fed decision and inflation data due this week."
-   },
-   {
-    "lang": "en",
-    "story": "Health: Rutgers study finds over one in five chatbot conversations touch on health."
-   },
-   {
-    "lang": "fr",
-    "story": "Lecornu annonce 60 000 places supplémentaires dans le supérieur, bourses étendues à environ 100 000 étudiants et indexées, fonds lycéen doublé, classes de seconde à 28."
-   },
-   {
-    "lang": "fr",
-    "story": "Fage appelle à arrêter la mobilisation, Unef et Union étudiante la poursuivent."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget de la Sécu en nouvelle lecture : 49.3 possible mardi, censure au plus tôt vendredi 11 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Sénat : vote sur l'ensemble du budget de l'État mercredi ; délai de 70 jours expirant le 17 décembre."
-   }
-  ],
   "2026-12-09": [
    {
     "lang": "vi",
@@ -603,6 +549,80 @@
    {
     "lang": "fr",
     "story": "Incendie du port Saint-Pierre à Hyères : quatre bateaux détruits, piste accidentelle."
+   }
+  ],
+  "2026-12-18": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 17/12 đóng cửa 1.648,63 điểm (-8,97; -0,54%), phiên giảm thứ ba liên tiếp, khối ngoại bán ròng khoảng 745 tỷ đồng trên HOSE; SJC đi ngang 131,5 - 135,5 triệu đồng/lượng, USD Vietcombank bán 26.290 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa 17/12 ở 20.400 đồng (-350 đồng, -1,69%), khối lượng khoảng 11,9 triệu cổ phiếu, bị khối ngoại và tự doanh bán ròng; KBSV khuyến nghị mua, giá mục tiêu 43.100 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Thủ tướng Lê Minh Hưng: tuyệt đối không để lợi ích nhóm cài cắm vào văn bản, chính sách; Phó Thủ tướng Nguyễn Văn Thắng họp tháo gỡ vướng mắc tạm hoãn xuất cảnh, mã số thuế tồn đọng."
+   },
+   {
+    "lang": "vi",
+    "story": "Nghị định 441/2026 sửa ưu đãi thuế TNDN: 10% trong 25 năm cho công nghệ chiến lược, 17% trong 10 năm cho sản phẩm công nghệ cao."
+   },
+   {
+    "lang": "vi",
+    "story": "Hà Nội 14 độ, Mẫu Sơn 4 độ ngày 17/12; từ 19/12 Hà Nội 9-11 độ."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: FCC votes unanimously to propose 275 MHz of lower 7 GHz for licensed 5G/6G with an auction targeted for 2028; AT&T says it met its open RAN goal with Nokia back alongside Ericsson; Optimum cuts debt by 17.9 billion dollars."
+   },
+   {
+    "lang": "en",
+    "story": "ECB raises deposit rate to 2.75 percent; Bank of England holds at 4 percent in a 5-4 vote."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street surges: S&P 500 up about 3.2 percent, Nasdaq over 4 percent, Nvidia up almost 12 percent."
+   },
+   {
+    "lang": "en",
+    "story": "Iran asks IMO to act on US blockade; Guards say four tankers exploded near Hormuz; Anthropic reportedly seeks 17 billion dollars for Nvidia chips."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Jokic and Morant fined 25,000 dollars each, no suspension."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Bulls beat Jazz 131-96 as Giddey nearly records a triple double; Bank of Japan expected to hike to 1.5 percent today."
+   },
+   {
+    "lang": "en",
+    "story": "Science: Hawaii team explains HMGB1 and BAP1 link in mesothelioma; Indian study ties belly fat loss to diabetes remission."
+   },
+   {
+    "lang": "fr",
+    "story": "Hommage national à Ginette Kolinka aux Invalides, présidé par Macron."
+   },
+   {
+    "lang": "fr",
+    "story": "Grève ADP à Roissy et Orly levée après accord avec la CGT et FO."
+   },
+   {
+    "lang": "fr",
+    "story": "Dernières motions de censure et adoption définitive des budgets attendues vendredi."
+   },
+   {
+    "lang": "fr",
+    "story": "CAC 40 +0,77 % à 8.074 points ; la BCE relève son taux de dépôt à 2,75 %."
+   },
+   {
+    "lang": "fr",
+    "story": "Grenoble : enquête rouverte sur la mort d'une jeune femme ; vigilance jaune neige-verglas dans les Alpes du Sud."
+   },
+   {
+    "lang": "fr",
+    "story": "Ligue Conférence : Monaco 6-0 Lincoln Red Imps, premier de la phase de ligue."
    }
   ]
  }
