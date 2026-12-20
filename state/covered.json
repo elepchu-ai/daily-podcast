@@ -1,48 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-10": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 9/12 bật tăng khoảng 29 điểm (+1,77%) lên gần 1.672 điểm, nhóm bất động sản dẫn dắt."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: giá xác nhận gần nhất 21.100 đồng (7/12); phiên 8/12 giảm khoảng 1,1%; chưa có báo giá đáng tin cậy cho phiên 9/12. Vàng SJC 132,5 - 136,5 triệu đồng/lượng."
-   },
-   {
-    "lang": "vi",
-    "story": "Techcombank phát hành thêm 3.000 tỷ đồng trái phiếu, tổng 52.500 tỷ đồng trong năm."
-   },
-   {
-    "lang": "en",
-    "story": "Fed raises rates a quarter point to 4.00-4.25 percent, 12-0 vote, signals two more hikes in 2027."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: SpaceX picks Qualcomm Dragonwing for US Starlink Mobile network (launch 2027); Nokia forecasts AI at 44 percent of network traffic by 2035."
-   },
-   {
-    "lang": "en",
-    "story": "Champions League: Arsenal 2-4 Real Madrid, Mbappé double; Madrid reach last 16."
-   },
-   {
-    "lang": "en",
-    "story": "Health: Johns Hopkins immunotherapy strategy in Cell Stem Cell; no best window for teen time-restricted eating."
-   },
-   {
-    "lang": "fr",
-    "story": "Deux motions de censure (118 signataires LFI-écologistes-GDR ; 60 députés PS) examinées vendredi 11 décembre ; d'autres le 14."
-   },
-   {
-    "lang": "fr",
-    "story": "Le RN vote contre le budget mais n'a pas arrêté sa position sur la censure."
-   },
-   {
-    "lang": "fr",
-    "story": "Déficit 2027 estimé à 5,1 % du PIB contre 5,4 % cette année, selon le gouvernement."
-   }
-  ],
   "2026-12-11": [
    {
     "lang": "vi",
@@ -635,6 +593,80 @@
    {
     "lang": "fr",
     "story": "Coupe de France : Angers et Nantes éliminés (0-3), Nice bat Toulouse 3-1."
+   }
+  ],
+  "2026-12-20": [
+   {
+    "lang": "vi",
+    "story": "Cuối tuần nghỉ giao dịch: mốc gần nhất vẫn là phiên thứ Sáu 18/12 (VN-Index 1.643,33 điểm); SJC quanh 131,5 - 136 triệu đồng/lượng, USD Vietcombank bán 26.250 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa xác nhận gần nhất 20.400 đồng (17/12, -1,69%); sáng 18/12 quanh 20.450-20.500 đồng; Techcombank tất toán sớm trái phiếu trong tháng 12."
+   },
+   {
+    "lang": "vi",
+    "story": "Chỉ thị 21-CT/TW của Ban Bí thư về Tết Đinh Mùi 2027: không thăm, chúc Tết cấp trên, cấm dùng công quỹ biếu quà lãnh đạo."
+   },
+   {
+    "lang": "vi",
+    "story": "Cháy khu nhà gần chợ Trung An, phường Trung Nhứt, Cần Thơ: 5 người một gia đình tử vong, Chính phủ yêu cầu điều tra."
+   },
+   {
+    "lang": "vi",
+    "story": "Cục CSGT nghiên cứu chỉ cảnh cáo và kiểm tra kiến thức với lỗi không đội mũ bảo hiểm lần đầu; rét đậm, rét hại miền Bắc đến khoảng 22/12, Hà Nội 10-12 độ."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Ericsson B-share +3.0% to 109.25 SEK on Friday (ADR 10.29 dollars); Huawei says over 1 million Ascend AI chips shipped in 2026 and targets record revenue near 1 trillion yuan."
+   },
+   {
+    "lang": "en",
+    "story": "IRGC says two more tankers hit mines in Hormuz; CENTCOM disputes it; Brent near 90 dollars, up 6 percent on the week."
+   },
+   {
+    "lang": "en",
+    "story": "UN Security Council votes 13-0 (Russia, China abstain) to wind down UNIFIL by end-2027; Hezbollah rejects it."
+   },
+   {
+    "lang": "en",
+    "story": "Trump expects to meet Kim Jong Un in 2027 and threatens to pull US troops from South Korea over trade."
+   },
+   {
+    "lang": "en",
+    "story": "Luigi Mangione sentenced to 425 months in federal court; balloons from Belarus hit a parked Ryanair jet in Kaunas."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Haaland scores twice as Man City beat Hull 2-1 at the Etihad; Newcastle win 4-1 at Brentford."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: NBA Detroit 118-109 Cleveland, Sacramento 123-112 New Orleans, Phoenix 119-113 Milwaukee."
+   },
+   {
+    "lang": "en",
+    "story": "Science: stone tools in central China dated to 146,000 years ago; Google releases Gemini Helium."
+   },
+   {
+    "lang": "fr",
+    "story": "Manifestation contre la vie chère du 19 décembre : 73 000 manifestants selon le ministère, 5 500 à Paris, 662 interpellations."
+   },
+   {
+    "lang": "fr",
+    "story": "Commerce de centre-ville touché à quelques jours de Noël ; sapins plus chers de 5 à 15 %."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu annonce saisir le Conseil constitutionnel sur la taxation rétroactive des indemnités de rupture ; aucune saisine enregistrée samedi matin."
+   },
+   {
+    "lang": "fr",
+    "story": "Tribunal administratif de Montreuil suspend une délibération régionale sur des aides aux élèves."
+   },
+   {
+    "lang": "fr",
+    "story": "Pas de grève SNCF nationale à Noël, mais perturbations locales (TER Nouvelle-Aquitaine, ouest francilien) ; PSG attendu à Saint-Pierre Milizac en Coupe de France."
    }
   ]
  }
