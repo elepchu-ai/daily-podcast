@@ -1,64 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-11": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 10/12 đóng cửa 1.672,03 điểm (+0,05), thanh khoản hơn 10.500 tỷ đồng, khối ngoại bán ròng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: 21.050 đồng phiên 10/12, đi ngang so với tham chiếu (số liệu Vietstock, chưa đối soát HOSE). Vàng SJC 132,5 - 136,5 triệu đồng/lượng."
-   },
-   {
-    "lang": "vi",
-    "story": "Techcombank nâng hạn mức tín dụng Eurowindow lên 1.300 tỷ đồng và duyệt bảo lãnh 20 tỷ đồng cho MobiFone Payment."
-   },
-   {
-    "lang": "vi",
-    "story": "Không khí lạnh: Hà Nội 17-19 độ, vùng núi dưới 15 độ, rét kéo dài đến cuối tuần sau."
-   },
-   {
-    "lang": "vi",
-    "story": "HĐND Hà Nội bế mạc kỳ họp thứ tám; cầu vượt sông Hồng đẩy nhanh trước APEC 2027."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street sell-off: S&P 500 -2.9% to 7,046.57, Nasdaq -3%, Dow -1,587 points on 3.7 percent inflation and AI funding worries."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Handelsbanken reportedly ranks Nokia above Ericsson; Ericsson AI scheduler trial on T-Mobile shows about 10 percent spectral efficiency gain; Nokia and SK Telecom RAN digital twin; Nokia AI-RAN lifts Elisa uplink 13 percent."
-   },
-   {
-    "lang": "en",
-    "story": "Israel: Eisenkot minority government faces Knesset confidence vote by Monday."
-   },
-   {
-    "lang": "en",
-    "story": "Champions League: Liverpool 1-2 Porto, Dortmund 2-1 Inter; NBA Cup final set for Spurs vs Celtics."
-   },
-   {
-    "lang": "en",
-    "story": "Science: experimental drug keeps mice slim on a high-fat, high-sugar diet."
-   },
-   {
-    "lang": "fr",
-    "story": "Deux motions de censure (gauche, PS) examinées ce vendredi à 9 h ; le RN ne les votera pas mais menace d'une motion sur les retraites."
-   },
-   {
-    "lang": "fr",
-    "story": "Le Sénat adopte le budget 2027 de l'État par 188 voix contre 123 ; adoption définitive visée le 18 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "Lecornu veut 3 à 4 milliards d'euros d'économies supplémentaires via les amendements sénatoriaux."
-   },
-   {
-    "lang": "fr",
-    "story": "Ligue des champions : Lens 4-0 Bodø/Glimt, Stuttgart 0-1 Lille."
-   }
-  ],
   "2026-12-12": [
    {
     "lang": "vi",
@@ -667,6 +609,64 @@
    {
     "lang": "fr",
     "story": "Pas de grève SNCF nationale à Noël, mais perturbations locales (TER Nouvelle-Aquitaine, ouest francilien) ; PSG attendu à Saint-Pierre Milizac en Coupe de France."
+   }
+  ],
+  "2026-12-21": [
+   {
+    "lang": "vi",
+    "story": "Số liệu mới nhất (phiên 18/12): VN-Index 1.643,33 điểm, giảm 5,3 điểm, phiên giảm thứ tư liên tiếp, thanh khoản HOSE khoảng 13.500 tỷ đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: mốc đóng cửa xác nhận gần nhất 20.400 đồng (17/12); phiên 18/12 nằm trong nhóm ngân hàng bị bán, chưa có giá đóng cửa được xác nhận."
+   },
+   {
+    "lang": "vi",
+    "story": "Ngày 22/12 kỷ niệm 82 năm Ngày thành lập Quân đội nhân dân Việt Nam."
+   },
+   {
+    "lang": "vi",
+    "story": "Mưa 30-60 mm, cục bộ trên 120 mm từ Hà Tĩnh đến Đà Nẵng đêm 19 và ngày 20/12."
+   },
+   {
+    "lang": "vi",
+    "story": "Ngành thuế tháo gỡ vướng mắc tạm hoãn xuất cảnh từ 16/12 đến cao điểm Tết."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: AT&T brings Nokia back for 600 MHz radios that work with Ericsson baseband via open RAN; Ericsson and Orange Spain AI-native RAN trial shows over 20 percent 5G downlink gain."
+   },
+   {
+    "lang": "en",
+    "story": "Premier League: Arsenal 3-2 Manchester United; Arsenal 37 points, six clear of City; United bottom on 11."
+   },
+   {
+    "lang": "en",
+    "story": "Rubio may join talks in Florida; Putin says Russia will reach its aims militarily if Kyiv refuses its demands; Zelensky floats Abu Dhabi talks after the holidays."
+   },
+   {
+    "lang": "en",
+    "story": "Kpler: Hormuz oil flows fell from 11.8 million barrels a day in November to about 10.5 million in December."
+   },
+   {
+    "lang": "en",
+    "story": "Science: early biological warning signs of rheumatoid arthritis appear years before joint symptoms."
+   },
+   {
+    "lang": "fr",
+    "story": "Budget 2027 définitivement adopté ; le délai de saisine du Conseil constitutionnel expire lundi, aucune saisine enregistrée dimanche matin."
+   },
+   {
+    "lang": "fr",
+    "story": "Lecornu et les députés Ensemble pour la République visent la rétroactivité sur les ruptures conventionnelles et le photovoltaïque."
+   },
+   {
+    "lang": "fr",
+    "story": "La majorité sénatoriale prévoit une saisine, la première sur une loi de finances depuis décembre 2023."
+   },
+   {
+    "lang": "fr",
+    "story": "Le Conseil a un mois pour statuer (huit jours en cas d'urgence) ; la promulgation avant le 31 décembre pourrait être retardée."
    }
   ]
  }
