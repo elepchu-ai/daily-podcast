@@ -1,60 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-13": [
-   {
-    "lang": "vi",
-    "story": "VN-Index khép tuần 7-11/12 ở 1.660,10 điểm, chỉ tăng 0,55 điểm; khối ngoại bán ròng khoảng 2.200 tỷ đồng cả tuần."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: giá đóng cửa xác nhận gần nhất 20.800 đồng (11/12); thứ Bảy 12/12 không giao dịch."
-   },
-   {
-    "lang": "vi",
-    "story": "Tô Lâm thăm Hoa Kỳ 12-15/12, dự G20 tại Miami ngày 14-15/12 theo lời mời của Tổng thống Trump."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: no new Ericsson item; Telia Finland ends talks with 315 positions cut from 1 January 2027; Hutchison Hong Kong completes 5G in new road tunnels."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street week: S&P 500 -3.2% for the week to 7,066.17, worst start to December since 2018, per Barron's."
-   },
-   {
-    "lang": "en",
-    "story": "France's UN ambassador: Iran has no right to control or toll Hormuz."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine says a Taganrog strike destroyed most of a Russian drone factory (Ukrainian claim)."
-   },
-   {
-    "lang": "en",
-    "story": "RSF: 35 journalists killed in the year to 1 December, lowest in 20 years."
-   },
-   {
-    "lang": "en",
-    "story": "Premier League Saturday: Man City 3-3 Chelsea, Liverpool 0-0 Leeds, Fulham 0-2 Brentford, Ipswich 0-3 Newcastle."
-   },
-   {
-    "lang": "en",
-    "story": "Science: Michigan study finds intermittent fasting reversed diabetes in mice; Penn AI study of online posts on unapproved weight-loss drugs finds side effects differing from trials."
-   },
-   {
-    "lang": "fr",
-    "story": "Miss France 2027: Shana Mendes (Miss Nord-Pas-de-Calais, 19) couronnée sur TF1 samedi."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget : nouvelles motions de censure attendues cette semaine ; adoption définitive du budget de l'État visée le 18 décembre."
-   },
-   {
-    "lang": "fr",
-    "story": "L'ambassadeur de France à l'ONU : l'Iran n'a pas le droit de contrôler Ormuz."
-   }
-  ],
   "2026-12-14": [
    {
     "lang": "vi",
@@ -679,6 +625,72 @@
    {
     "lang": "fr",
     "story": "Projet d'attentat attribué à deux jeunes : précisions du procureur antiterroriste ; vigilance crues dans quatre départements d'Occitanie."
+   }
+  ],
+  "2026-12-23": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 22/12 đóng cửa 1.619,59 điểm (+0,93), dứt chuỗi 5 phiên giảm; khối ngoại mua ròng hơn 380 tỷ đồng; SJC 130,5 - 134,5 triệu đồng/lượng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: phiên 22/12 giảm khoảng 0,26%, còn khoảng 19.400 đồng; khối ngoại bán ròng nhẹ khoảng 15 tỷ đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Thu ngân sách đến 15/12 vượt dự toán gần 295.000 tỷ đồng; xuất nhập khẩu cả năm ước đạt 1.255 tỷ USD, nhập siêu khoảng 7 tỷ USD."
+   },
+   {
+    "lang": "vi",
+    "story": "Nghị định 444/2026 (hiệu lực 1/2/2027): phạt hàng giả, hàng cấm tối đa 400 triệu đồng với tổ chức, gồm cả livestream gian dối."
+   },
+   {
+    "lang": "vi",
+    "story": "Thủ tướng dự tổng kết ngành KH&CN (ngân sách 2027 khoảng 120.000 tỷ đồng); Hà Nội rét 15-19 độ, đợt lạnh mới từ khoảng 25/12."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: SpaceX Starship Flight 16 deploys 24 Starlink V3 satellites and recovers both stages; FCC holds up Verizon copper retirement; Ericsson A share about 110 kronor on Tuesday morning."
+   },
+   {
+    "lang": "en",
+    "story": "Nvidia drops 4-5% and China threatens countermeasures over the chip export bill; OpenAI and Anthropic release new models."
+   },
+   {
+    "lang": "en",
+    "story": "Brent settles at 93.90 dollars; Iran blames the US for a deadly drone strike in Iraq."
+   },
+   {
+    "lang": "en",
+    "story": "Ukraine reports its first strike with a homegrown FP-7 ballistic missile; Serbia blast toll rises to 20; EU pays Ukraine nearly 10 billion euros; Peru landslide kills at least 23."
+   },
+   {
+    "lang": "en",
+    "story": "Health: FDA grants accelerated approval to Gilead's Zenddmya cell therapy for multiple myeloma; Spurs beat Bucks 118-103."
+   },
+   {
+    "lang": "fr",
+    "story": "Macron à Beyrouth propose une nouvelle mission multinationale pour succéder à la FINUL."
+   },
+   {
+    "lang": "fr",
+    "story": "Amine Kessaci quitte Les Écologistes et soutient Raphaël Glucksmann."
+   },
+   {
+    "lang": "fr",
+    "story": "Des entreprises forestières bloquent le dépôt pétrolier de Vern-sur-Seiche, près de Rennes."
+   },
+   {
+    "lang": "fr",
+    "story": "CAC 40 +0,55 % à 8 267 points ; STMicroelectronics et Soitec en forte baisse, Eiffage remonte."
+   },
+   {
+    "lang": "fr",
+    "story": "Avengers : Doomsday dépasse 2 millions d'entrées ; verdict au procès de la mort de Maradona."
+   },
+   {
+    "lang": "fr",
+    "story": "Sport : Lara Colturi remporte le slalom de Courchevel ; Nantes champion d'automne en handball."
    }
   ]
  }
