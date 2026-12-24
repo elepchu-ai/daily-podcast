@@ -1,80 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-14": [
-   {
-    "lang": "vi",
-    "story": "Thứ Hai 14/12, phiên đầu tuần chưa mở; Yuanta khuyên thận trọng, hỗ trợ 1.650 điểm, kháng cự 1.680-1.690. Vàng SJC 132 - 136 triệu đồng/lượng, gần như không đổi."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa phiên 11/12 quanh 20.800 - 21.000 đồng tùy nguồn; TCBS dự báo tín dụng 2026 tăng trên 16%, cao hơn định hướng 15% của NHNN."
-   },
-   {
-    "lang": "vi",
-    "story": "Việt Nam - Mỹ dự kiến ký thỏa thuận thương mại tại G20 ngày 14/12: thuế hàng công nghiệp Mỹ về 0%, bỏ thuế gần như toàn bộ nông sản Mỹ (theo USTR Greer)."
-   },
-   {
-    "lang": "vi",
-    "story": "Đấu giá thành công 3.790 căn hộ tái định cư Thủ Thiêm với hơn 18.313 tỷ đồng, lần bán thứ năm, chỉ hai doanh nghiệp tham gia."
-   },
-   {
-    "lang": "vi",
-    "story": "Thương mại Việt Nam - Ấn Độ 10 tháng đạt 17,1 tỷ USD (+27,4%); Giải Siêu trí nhớ thế giới tại TP.HCM bế mạc, có kỷ lục mới; không khí lạnh ở Đông Bắc Bộ đến hết 15/12."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Swisscom keeps Ericsson as sole Swiss supplier while Fastweb picks it for Italy; Ericsson's pre-standard 6G testbed in Kista hands a device over on 400 MHz of cmWave spectrum; Telefónica Germany ends its Nokia core experiment."
-   },
-   {
-    "lang": "en",
-    "story": "Serbia: Prva Iskra explosives plant blasts kill at least 13, over 1,700 injured; sabotage not ruled out."
-   },
-   {
-    "lang": "en",
-    "story": "Belgium: PM De Wever resigns over a 10 billion euro deficit-cutting deadlock."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine: Kremlin says Putin proposes big prisoner swap on 15-16 December; Pope Leo names seven new cardinals for 22 February."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Celtics beat Spurs 94-84 in the NBA Cup final, Tatum named MVP."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Premier League Sunday, Arsenal 4-1 Bournemouth, Coventry 0-6 Aston Villa; Italy beat Spain 3-1 to win the U-17 World Cup."
-   },
-   {
-    "lang": "en",
-    "story": "Science and health: Genmab phase 3 trial of epcoritamab in lymphoma met its main goal; NIH and Novo Nordisk to study semaglutide for long COVID."
-   },
-   {
-    "lang": "fr",
-    "story": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d'inéligibilité sans exécution immédiate."
-   },
-   {
-    "lang": "fr",
-    "story": "David Lisnard réunit environ 15 000 personnes à Chassieu pour son premier grand meeting de campagne."
-   },
-   {
-    "lang": "fr",
-    "story": "Grève sur le RER A et les lignes L et J depuis Saint-Lazare contre le transfert de personnels lié à la concurrence."
-   },
-   {
-    "lang": "fr",
-    "story": "Six adolescents arrêtés pour violence commandée sur Snapchat, Mbappé sur une liste de cibles ; Valentin, 22 ans, tué à Nîmes : marche non autorisée, deux suspects détenus."
-   },
-   {
-    "lang": "fr",
-    "story": "Le pape nomme Mgr Laurent Ulrich cardinal (consistoire du 22 février)."
-   },
-   {
-    "lang": "fr",
-    "story": "Football : France battue 1-0 par le Sénégal pour la troisième place du Mondial U17 ; décès de Jean-Louis Calméjane à 76 ans."
-   }
-  ],
   "2026-12-15": [
    {
     "lang": "vi",
@@ -691,6 +617,84 @@
    {
     "lang": "fr",
     "story": "Sport : Lara Colturi remporte le slalom de Courchevel ; Nantes champion d'automne en handball."
+   }
+  ],
+  "2026-12-24": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 23/12 giảm 14 điểm (-0,86%) còn 1.605,59, đáy kể từ tháng 3; SJC đứng ở 130,5 - 134,5 triệu đồng/lượng, tỷ giá trung tâm 25.719 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa 23/12 ở 19.150 đồng (-250 đồng, -1,29%), khối ngoại bán ròng khoảng 11 tỷ; Techcombank nâng lợi suất chứng chỉ tiền gửi 6 tháng lên 8,8%/năm."
+   },
+   {
+    "lang": "vi",
+    "story": "Tô Lâm đề nghị nâng Bình dân học vụ số thành nhiệm vụ phát triển năng lực con người."
+   },
+   {
+    "lang": "vi",
+    "story": "TP.HCM sáp nhập Sở Du lịch, chuyển Sở An toàn thực phẩm thành chi cục thuộc Sở Y tế, hiệu lực 1/1/2027."
+   },
+   {
+    "lang": "vi",
+    "story": "Hà Nội: từ 1/1/2027 xe máy xăng chạy ứng dụng không được vào vùng phát thải thấp Hoàn Kiếm, Cửa Nam; rét đậm từ đêm 25/12, Hà Nội 9-11 độ."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Ericsson and Telefónica Germany trial post-quantum encryption for 5G roaming; El Salvador licenses Starlink direct-to-phone; FCC offers two-year event spectrum licences."
+   },
+   {
+    "lang": "en",
+    "story": "Russian barrage kills at least 16 across Ukraine hours before the Christmas truce; Finland downs an unidentified object."
+   },
+   {
+    "lang": "en",
+    "story": "Trump says no immediate plan to strike Iran; Brent falls to 90.65 dollars; US core PCE hits 3.4 percent."
+   },
+   {
+    "lang": "en",
+    "story": "Beirut Christmas tree torched amid Hezbollah protests; Sanaa camp attack kills at least 19; nine shot dead near Johannesburg."
+   },
+   {
+    "lang": "en",
+    "story": "S&P cuts Nvidia to AA-; US speeds up planning for possible strikes on Cuba."
+   },
+   {
+    "lang": "en",
+    "story": "Health: FDA sets early July target for Compass psilocybin depression drug; Hong Kong study links statins to lower risk in high-risk adults under 40."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Pistons 127-117 Thunder, Mavericks 128-118 Warriors, Wizards 109-102 Raptors."
+   },
+   {
+    "lang": "fr",
+    "story": "Gel supplémentaire de près de 2 milliards pour les ministères ; emprunt record de 340 milliards en 2027."
+   },
+   {
+    "lang": "fr",
+    "story": "Stellantis arrêtera l'usine de Rennes tout le mois de février."
+   },
+   {
+    "lang": "fr",
+    "story": "Vern-sur-Seiche : les forestiers passeront Noël au dépôt et réclament 42 centimes par litre."
+   },
+   {
+    "lang": "fr",
+    "story": "Tours : les parents du lycéen éborgné demandent des excuses publiques aux policiers."
+   },
+   {
+    "lang": "fr",
+    "story": "Luka Gaugein toujours recherché à Strasbourg et Kehl ; bronchiolite en phase épidémique en Île-de-France."
+   },
+   {
+    "lang": "fr",
+    "story": "CAC 40 +1,07 % à 8.355 points, cinquième hausse d'affilée."
+   },
+   {
+    "lang": "fr",
+    "story": "Clint Eastwood mort à 96 ans : hommages de l'Élysée et de Thierry Frémaux."
    }
   ]
  }
