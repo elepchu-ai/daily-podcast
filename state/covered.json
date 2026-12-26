@@ -1,72 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-16": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 15/12 đóng cửa 1.659,18 điểm (-2,84; -0,17%), khối ngoại quay lại mua ròng khoảng 128 tỷ đồng sau ba phiên bán ròng; SJC đi ngang 131,5 - 135,5 triệu đồng/lượng, tỷ giá trung tâm 25.701 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: chốt phiên 15/12 quanh 21.000 - 21.050 đồng, giao dịch thỏa thuận khoảng 119 tỷ đồng; Nhất Việt khuyến nghị mua, giá mục tiêu 26.300 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "HOSE công bố danh sách dự kiến phân bảng: 131 mã vào Bảng chính, GVR, HVN, BCM, DGC, GEE vắng mặt."
-   },
-   {
-    "lang": "vi",
-    "story": "Vinhomes nâng vốn đầu tư Hạ Long Xanh lên khoảng 528.480 tỷ đồng (khoảng 20 tỷ USD)."
-   },
-   {
-    "lang": "vi",
-    "story": "Phó Thủ tướng Phạm Gia Túc yêu cầu hoàn thiện nghị định kinh doanh xăng dầu trong tháng 12; Bắc Bộ rét đậm, Hà Nội 17-19 độ."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson and Etisalat UAE extend their 6G MoU; Ericsson B share near 105 kronor, buyback of 2.55 million shares last week; BT and Nokia extend partnership to 2034; Nomura on Huawei Ascend chips."
-   },
-   {
-    "lang": "en",
-    "story": "Russia and Ukraine begin largest prisoner swap (1,702 each side); Christmas truce 24-26 December announced."
-   },
-   {
-    "lang": "en",
-    "story": "Gansu earthquake toll reaches 62; Iran says it is working to break the US naval blockade; Qatar-linked LNG carrier hit in Hormuz."
-   },
-   {
-    "lang": "en",
-    "story": "Anthropic, OpenAI and Meta disrupt a Russian AI recruiting operation; Anthropic backs TeraWulf bond interest; Nvidia stretches payment terms."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Randle buzzer-beater gives Nets 108-106 over Pistons; Celtics beat Wizards 134-103, sixth straight win."
-   },
-   {
-    "lang": "en",
-    "story": "Science: concussion recovery study in athletes; older adults choose safer options 18 percent more often; PFAS and breast cancer link flagged by NIH."
-   },
-   {
-    "lang": "fr",
-    "story": "Hommage national à Ginette Kolinka : la famille s'oppose à la présence du RN, qui maintient sa venue aux Invalides jeudi."
-   },
-   {
-    "lang": "fr",
-    "story": "Nanterre : partiels annulés, fermeture administrative jusqu'à samedi."
-   },
-   {
-    "lang": "fr",
-    "story": "Péages : bras de fer Vinci-gouvernement sur la taxe, hausse moyenne prévue de 2,5 %."
-   },
-   {
-    "lang": "fr",
-    "story": "Valentin à Nîmes : la procureure menacée de mort, le pôle haine en ligne saisi ; Duralex obtient un prêt d'État de 4 millions d'euros."
-   },
-   {
-    "lang": "fr",
-    "story": "Prime de Noël versée à 2,3 millions de foyers ; Sibyle Veil contre la privatisation de l'audiovisuel public."
-   }
-  ],
   "2026-12-17": [
    {
     "lang": "vi",
@@ -699,6 +633,80 @@
    {
     "lang": "fr",
     "story": "CAC 40 +0,32 % à 8.382 points, près de +2,8 % sur la semaine."
+   }
+  ],
+  "2026-12-26": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 25/12 tăng nhẹ 2,03 điểm lên 1.573,14 nhưng cả tuần giảm khoảng 70 điểm; khối ngoại bán ròng gần 500 tỷ đồng; SJC 131,5 - 135,5 triệu đồng/lượng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa 25/12 ở 18.300 đồng (-450 đồng, -2,4%), phiên giảm thứ năm; hơn 3,5 tỷ cổ phiếu niêm yết bổ sung bắt đầu giao dịch."
+   },
+   {
+    "lang": "vi",
+    "story": "Thủ tướng Lê Minh Hưng yêu cầu ngành ngân hàng ưu tiên ổn định vĩ mô, không ép hạ lãi suất bằng mọi giá."
+   },
+   {
+    "lang": "vi",
+    "story": "Tô Lâm chỉ đạo công tác dân vận và đối ngoại, coi APEC 2027 là ưu tiên hàng đầu."
+   },
+   {
+    "lang": "vi",
+    "story": "Cháy nhà trên đường Lý Thường Kiệt (TP.HCM) đêm Giáng sinh; Cần Thơ phá đường dây cá độ hơn 1.000 tỷ đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "Miền Bắc rét đỉnh điểm 26-27/12, vùng núi dưới 3 độ; miền Trung mưa lớn."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: no fresh Ericsson item over the Swedish holiday; India defends satellite rules as Starlink meets security requirements; FCC speeds Dish Wireless claim payouts from a 2.4 billion dollar trust; India frees leased-line tariffs; Maroc Telecom to buy Dataprotect."
+   },
+   {
+    "lang": "en",
+    "story": "Russia-Ukraine truce ends without extension; Finland reports a new airspace violation by a Russian aircraft."
+   },
+   {
+    "lang": "en",
+    "story": "Trump says he will sign the AI chip export bill; SK Hynix plans a 10 billion dollar fund; Korea customs hack hits 860,000 travellers; Dutch court bans Meta glasses sales."
+   },
+   {
+    "lang": "en",
+    "story": "Pakistan funeral bombing kills at least 27; Peru mudslide toll reaches 64; US winter storm disrupts Christmas travel."
+   },
+   {
+    "lang": "en",
+    "story": "Health: WHO virus advisers review Urumqi MERS; 367 contacts traced, no new cases reported."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Spurs 93-91 Knicks (Wembanyama 41); Celtics 131-85 Heat; Boxing Day Test under way."
+   },
+   {
+    "lang": "fr",
+    "story": "Le site de paiement des amendes suspendu après une suspicion de cyberattaque (jusqu'à 2,7 millions de références)."
+   },
+   {
+    "lang": "fr",
+    "story": "Pantin : le suspect présenté ce samedi à un juge d'instruction."
+   },
+   {
+    "lang": "fr",
+    "story": "Grandes marées : deux noyés à Ploemeur."
+   },
+   {
+    "lang": "fr",
+    "story": "Au 1er janvier : gaz +3,9 %, timbre vert à 1,67 €, transports franciliens +2,8 %."
+   },
+   {
+    "lang": "fr",
+    "story": "Sondage Harris : Le Pen en tête, Lisnard au coude-à-coude avec Mélenchon."
+   },
+   {
+    "lang": "fr",
+    "story": "Faux parfums démantelés en Île-de-France ; 6,8 millions d'entrées en une semaine au cinéma."
    }
   ]
  }
