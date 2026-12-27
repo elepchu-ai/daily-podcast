@@ -1,72 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-17": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 16/12 đóng cửa 1.657,60 điểm (-1,58; -0,1%), thanh khoản giảm 22% còn khoảng 11.960 tỷ đồng; SJC đi ngang 131,5 - 135,5 triệu đồng/lượng, tỷ giá trung tâm kỷ lục 25.707 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa 16/12 ở 20.750 đồng (-250 đồng, -1,2%); Techcombank phân phối gần 99% ESOP giá 10.000 đồng, thu gần 296,5 tỷ đồng, vốn điều lệ dự kiến khoảng 106.593 tỷ đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Việt - Mỹ ký tuyên bố chung kết thúc đàm phán thương mại đối ứng; Thủ tướng nói thuế thấp hơn nhiều mức từng công bố."
-   },
-   {
-    "lang": "vi",
-    "story": "Cục CSGT soạn nghị định thay Nghị định 168: một số lỗi nhẹ chỉ cảnh cáo; Bộ GD&ĐT xem xét điều chỉnh các môn tích hợp."
-   },
-   {
-    "lang": "vi",
-    "story": "Cháy khu du lịch Đại Nam làm một quản lý tử vong; Bắc Bộ rét, đợt lạnh rất mạnh từ đêm 19/12."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: du signs a 6G roadmap MoU with Ericsson at GITEX; leadership reshuffle puts Sean Cryan over EMEA and Patrick Johansson over Asia-Pacific; FCC vote today on 275 MHz at 7 GHz; Huawei heads for record sales."
-   },
-   {
-    "lang": "en",
-    "story": "ECB and Bank of England decide on rates today, Bank of Japan Friday; hikes widely expected."
-   },
-   {
-    "lang": "en",
-    "story": "Iran says it has begun operations to break the US blockade; CENTCOM says 163 vessels redirected."
-   },
-   {
-    "lang": "en",
-    "story": "Kushner and Witkoff in Belarus for day two of the prisoner swap; Lee Jae Myung to meet Trump Friday; India coal mine blast toll 18."
-   },
-   {
-    "lang": "en",
-    "story": "OpenAI launches Skydive voice agent; Google makes Gemini computer use free in four countries."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Crystal Palace 1-0 Sunderland, Liverpool 4-2 Bournemouth in Carabao Cup; PSG 2-0 Sundowns in Intercontinental Cup. Science: Stanford finds two gut molecules affecting brain function rise with age."
-   },
-   {
-    "lang": "fr",
-    "story": "Lecornu déclenche deux derniers 49.3 sur les budgets de l'État et de la Sécu, adoption attendue vendredi ; Larcher dénonce une rupture de confiance."
-   },
-   {
-    "lang": "fr",
-    "story": "Cour de cassation refuse de transmettre la QPC de Marine Le Pen ; audience au fond maintenue au 4 mars 2027."
-   },
-   {
-    "lang": "fr",
-    "story": "Hommage à Ginette Kolinka : Macron appelle le RN à la décence."
-   },
-   {
-    "lang": "fr",
-    "story": "CAC 40 -1,37 % à 8.012,95 ; Vinci prêt à saisir la justice sur la taxe autoroutes ; Ninkasi sort de la sauvegarde."
-   },
-   {
-    "lang": "fr",
-    "story": "Incendie du port Saint-Pierre à Hyères : quatre bateaux détruits, piste accidentelle."
-   }
-  ],
   "2026-12-18": [
    {
     "lang": "vi",
@@ -707,6 +641,84 @@
    {
     "lang": "fr",
     "story": "Faux parfums démantelés en Île-de-France ; 6,8 millions d'entrées en une semaine au cinéma."
+   }
+  ],
+  "2026-12-27": [
+   {
+    "lang": "vi",
+    "story": "SJC sáng 27/12 giữ nguyên 131,5 - 135,5 triệu đồng/lượng, cao hơn giá thế giới quy đổi khoảng 21 triệu; Vietcombank bán USD 26.100 đồng; VN-Index nghỉ cuối tuần ở 1.573,14."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: giá gần nhất 18.300 đồng (25/12, -2,4%), khớp hơn 20 triệu cổ phiếu, khối ngoại bán ròng hơn 3 triệu cổ phiếu; Techcom Life ra mắt đặc quyền \"Sống Trọn\"."
+   },
+   {
+    "lang": "vi",
+    "story": "Nghị quyết 51: gỡ tạm hoãn xuất cảnh cho gần 200.000 trường hợp nợ thuế."
+   },
+   {
+    "lang": "vi",
+    "story": "Từ 1/1/2027 thuế VAT nhiều hàng hóa, dịch vụ trở lại 10%."
+   },
+   {
+    "lang": "vi",
+    "story": "Thang máy khách sạn ở Vũng Tàu tụt từ tầng 9, 7 người bị thương."
+   },
+   {
+    "lang": "en",
+    "story": "Russia hit Kyiv with 11 ballistic missiles and drones after the truce expired: 1 dead, 13 hurt, 3,000 blocks without heat."
+   },
+   {
+    "lang": "en",
+    "story": "Hezbollah's longest airport road sit-in cancels more than 30 Beirut flights."
+   },
+   {
+    "lang": "en",
+    "story": "Congo: Ebola deaths reach 7,021; Kinshasa floods kill at least 115."
+   },
+   {
+    "lang": "en",
+    "story": "SoftBank reportedly pauses SB Energy listing; Brazil retirement home fire kills at least 13."
+   },
+   {
+    "lang": "en",
+    "story": "US Navy base ship seen off Cuba as Trump weighs military action."
+   },
+   {
+    "lang": "en",
+    "story": "Researchers say AI agents ran hacking campaigns against defence suppliers."
+   },
+   {
+    "lang": "en",
+    "story": "Telecom: SpaceX patents laser relay for direct-to-phone traffic; Starlink Mobile launches in Seychelles with Airtel."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Man City win 2-1 at Newcastle, Liverpool held at Hull; Wizards beat Blazers 123-113; Australia 81/3 in rain-hit Test."
+   },
+   {
+    "lang": "fr",
+    "story": "Cyberattaque contre le cabinet Darrois : des pirates menacent de publier des documents mardi."
+   },
+   {
+    "lang": "fr",
+    "story": "Pantin : le suspect mis en examen pour meurtre et écroué."
+   },
+   {
+    "lang": "fr",
+    "story": "Bernay : un enfant et sa mère grièvement blessés par deux trains le 25 décembre."
+   },
+   {
+    "lang": "fr",
+    "story": "Le site « Où va ma France » toujours accessible malgré le blocage ordonné par la justice."
+   },
+   {
+    "lang": "fr",
+    "story": "Joy, 15 ans, disparue à Bauzemont ; stations de ski : Noël plus calme côté clientèle française."
+   },
+   {
+    "lang": "fr",
+    "story": "Ski : neuf Français engagés pour la descente de Bormio lundi."
    }
   ]
  }
