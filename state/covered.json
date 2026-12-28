@@ -1,80 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-18": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 17/12 đóng cửa 1.648,63 điểm (-8,97; -0,54%), phiên giảm thứ ba liên tiếp, khối ngoại bán ròng khoảng 745 tỷ đồng trên HOSE; SJC đi ngang 131,5 - 135,5 triệu đồng/lượng, USD Vietcombank bán 26.290 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa 17/12 ở 20.400 đồng (-350 đồng, -1,69%), khối lượng khoảng 11,9 triệu cổ phiếu, bị khối ngoại và tự doanh bán ròng; KBSV khuyến nghị mua, giá mục tiêu 43.100 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Thủ tướng Lê Minh Hưng: tuyệt đối không để lợi ích nhóm cài cắm vào văn bản, chính sách; Phó Thủ tướng Nguyễn Văn Thắng họp tháo gỡ vướng mắc tạm hoãn xuất cảnh, mã số thuế tồn đọng."
-   },
-   {
-    "lang": "vi",
-    "story": "Nghị định 441/2026 sửa ưu đãi thuế TNDN: 10% trong 25 năm cho công nghệ chiến lược, 17% trong 10 năm cho sản phẩm công nghệ cao."
-   },
-   {
-    "lang": "vi",
-    "story": "Hà Nội 14 độ, Mẫu Sơn 4 độ ngày 17/12; từ 19/12 Hà Nội 9-11 độ."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: FCC votes unanimously to propose 275 MHz of lower 7 GHz for licensed 5G/6G with an auction targeted for 2028; AT&T says it met its open RAN goal with Nokia back alongside Ericsson; Optimum cuts debt by 17.9 billion dollars."
-   },
-   {
-    "lang": "en",
-    "story": "ECB raises deposit rate to 2.75 percent; Bank of England holds at 4 percent in a 5-4 vote."
-   },
-   {
-    "lang": "en",
-    "story": "Wall Street surges: S&P 500 up about 3.2 percent, Nasdaq over 4 percent, Nvidia up almost 12 percent."
-   },
-   {
-    "lang": "en",
-    "story": "Iran asks IMO to act on US blockade; Guards say four tankers exploded near Hormuz; Anthropic reportedly seeks 17 billion dollars for Nvidia chips."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Jokic and Morant fined 25,000 dollars each, no suspension."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Bulls beat Jazz 131-96 as Giddey nearly records a triple double; Bank of Japan expected to hike to 1.5 percent today."
-   },
-   {
-    "lang": "en",
-    "story": "Science: Hawaii team explains HMGB1 and BAP1 link in mesothelioma; Indian study ties belly fat loss to diabetes remission."
-   },
-   {
-    "lang": "fr",
-    "story": "Hommage national à Ginette Kolinka aux Invalides, présidé par Macron."
-   },
-   {
-    "lang": "fr",
-    "story": "Grève ADP à Roissy et Orly levée après accord avec la CGT et FO."
-   },
-   {
-    "lang": "fr",
-    "story": "Dernières motions de censure et adoption définitive des budgets attendues vendredi."
-   },
-   {
-    "lang": "fr",
-    "story": "CAC 40 +0,77 % à 8.074 points ; la BCE relève son taux de dépôt à 2,75 %."
-   },
-   {
-    "lang": "fr",
-    "story": "Grenoble : enquête rouverte sur la mort d'une jeune femme ; vigilance jaune neige-verglas dans les Alpes du Sud."
-   },
-   {
-    "lang": "fr",
-    "story": "Ligue Conférence : Monaco 6-0 Lincoln Red Imps, premier de la phase de ligue."
-   }
-  ],
   "2026-12-19": [
    {
     "lang": "vi",
@@ -719,6 +645,72 @@
    {
     "lang": "fr",
     "story": "Ski : neuf Français engagés pour la descente de Bormio lundi."
+   }
+  ],
+  "2026-12-28": [
+   {
+    "lang": "vi",
+    "story": "Sáng 28/12: VN-Index chờ phiên đầu tuần ở 1.573,14 điểm; SJC 131,5 - 135,5 triệu đồng/lượng; tỷ giá trung tâm 25.701 đồng, Vietcombank bán 26.100 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa gần nhất 18.300 đồng (25/12, -2,4%), cả tuần mất hơn 9%; lãi suất tiết kiệm 6 tháng khoảng 6,05%/năm."
+   },
+   {
+    "lang": "vi",
+    "story": "Thủ tướng Lê Minh Hưng dự Hội nghị cấp cao Mekong - Lan Thương lần 5 tại Quế Lâm (27-28/12)."
+   },
+   {
+    "lang": "vi",
+    "story": "Chỉ thị Tết Đinh Mùi: không để thiếu hàng, tăng giá bất hợp lý; chi gộp lương hưu tháng 1 và 2."
+   },
+   {
+    "lang": "vi",
+    "story": "An toàn thực phẩm sẽ về một đầu mối duy nhất là Bộ Y tế từ tháng 4 năm sau."
+   },
+   {
+    "lang": "en",
+    "story": "Serbia: student-backed professor Radomir Saicic wins the presidency in a first-round landslide."
+   },
+   {
+    "lang": "en",
+    "story": "Hezbollah confirms military commander Mohammed Ali Sharaf killed in an Israeli strike south of Beirut."
+   },
+   {
+    "lang": "en",
+    "story": "Intercepted Houthi missile debris kills 2 in Riyadh; Fico heads to Moscow; Díaz-Canel rejects surrender as US tankers mass in Florida."
+   },
+   {
+    "lang": "en",
+    "story": "Telecom: stc agrees to buy 96% of Jordan's Umniah for 575 million dollars; New Zealand weighs a Melbourne-Invercargill subsea cable."
+   },
+   {
+    "lang": "en",
+    "story": "Stampedes kill at least 20 in Bauchi and 21 in Yaoundé; record Himalayan snow kills at least 12."
+   },
+   {
+    "lang": "en",
+    "story": "Health and sport: structured exercise cuts atrial fibrillation time by 45%; Arsenal drop points at Palace; Flagg scores 41; Australia bowled out for 228 at the MCG."
+   },
+   {
+    "lang": "fr",
+    "story": "Le BHV Marais et le BHV Parly 2 ferment au public ; décision du tribunal attendue le 11 janvier."
+   },
+   {
+    "lang": "fr",
+    "story": "La Grande-Motte : une fillette meurt après une chute d'un manège, deux gardes à vue."
+   },
+   {
+    "lang": "fr",
+    "story": "Disparition de Joy : téléphone retrouvé dans le canal, piste accidentelle privilégiée."
+   },
+   {
+    "lang": "fr",
+    "story": "Présidentielle : 120 personnalités soutiennent Villepin ; premier meeting de Teddy Riner en Guadeloupe."
+   },
+   {
+    "lang": "fr",
+    "story": "Retraites : +1,8 % et cumul emploi-retraite durci au 1er janvier ; un mort dans le tunnel du Siaix ; Top 14 : Toulouse bat Toulon 31-6."
    }
   ]
  }
