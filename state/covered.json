@@ -1,80 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-20": [
-   {
-    "lang": "vi",
-    "story": "Cuối tuần nghỉ giao dịch: mốc gần nhất vẫn là phiên thứ Sáu 18/12 (VN-Index 1.643,33 điểm); SJC quanh 131,5 - 136 triệu đồng/lượng, USD Vietcombank bán 26.250 đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: đóng cửa xác nhận gần nhất 20.400 đồng (17/12, -1,69%); sáng 18/12 quanh 20.450-20.500 đồng; Techcombank tất toán sớm trái phiếu trong tháng 12."
-   },
-   {
-    "lang": "vi",
-    "story": "Chỉ thị 21-CT/TW của Ban Bí thư về Tết Đinh Mùi 2027: không thăm, chúc Tết cấp trên, cấm dùng công quỹ biếu quà lãnh đạo."
-   },
-   {
-    "lang": "vi",
-    "story": "Cháy khu nhà gần chợ Trung An, phường Trung Nhứt, Cần Thơ: 5 người một gia đình tử vong, Chính phủ yêu cầu điều tra."
-   },
-   {
-    "lang": "vi",
-    "story": "Cục CSGT nghiên cứu chỉ cảnh cáo và kiểm tra kiến thức với lỗi không đội mũ bảo hiểm lần đầu; rét đậm, rét hại miền Bắc đến khoảng 22/12, Hà Nội 10-12 độ."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: Ericsson B-share +3.0% to 109.25 SEK on Friday (ADR 10.29 dollars); Huawei says over 1 million Ascend AI chips shipped in 2026 and targets record revenue near 1 trillion yuan."
-   },
-   {
-    "lang": "en",
-    "story": "IRGC says two more tankers hit mines in Hormuz; CENTCOM disputes it; Brent near 90 dollars, up 6 percent on the week."
-   },
-   {
-    "lang": "en",
-    "story": "UN Security Council votes 13-0 (Russia, China abstain) to wind down UNIFIL by end-2027; Hezbollah rejects it."
-   },
-   {
-    "lang": "en",
-    "story": "Trump expects to meet Kim Jong Un in 2027 and threatens to pull US troops from South Korea over trade."
-   },
-   {
-    "lang": "en",
-    "story": "Luigi Mangione sentenced to 425 months in federal court; balloons from Belarus hit a parked Ryanair jet in Kaunas."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: Haaland scores twice as Man City beat Hull 2-1 at the Etihad; Newcastle win 4-1 at Brentford."
-   },
-   {
-    "lang": "en",
-    "story": "Sport: NBA Detroit 118-109 Cleveland, Sacramento 123-112 New Orleans, Phoenix 119-113 Milwaukee."
-   },
-   {
-    "lang": "en",
-    "story": "Science: stone tools in central China dated to 146,000 years ago; Google releases Gemini Helium."
-   },
-   {
-    "lang": "fr",
-    "story": "Manifestation contre la vie chère du 19 décembre : 73 000 manifestants selon le ministère, 5 500 à Paris, 662 interpellations."
-   },
-   {
-    "lang": "fr",
-    "story": "Commerce de centre-ville touché à quelques jours de Noël ; sapins plus chers de 5 à 15 %."
-   },
-   {
-    "lang": "fr",
-    "story": "Lecornu annonce saisir le Conseil constitutionnel sur la taxation rétroactive des indemnités de rupture ; aucune saisine enregistrée samedi matin."
-   },
-   {
-    "lang": "fr",
-    "story": "Tribunal administratif de Montreuil suspend une délibération régionale sur des aides aux élèves."
-   },
-   {
-    "lang": "fr",
-    "story": "Pas de grève SNCF nationale à Noël, mais perturbations locales (TER Nouvelle-Aquitaine, ouest francilien) ; PSG attendu à Saint-Pierre Milizac en Coupe de France."
-   }
-  ],
   "2026-12-21": [
    {
     "lang": "vi",
@@ -703,6 +629,80 @@
    {
     "lang": "fr",
     "story": "CAC 40 +0,23 % à environ 8.401 points ; Avengers dépasse 3,2 millions d'entrées ; Odermatt gagne à Bormio."
+   }
+  ],
+  "2026-12-30": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 29/12 tăng 14,72 điểm lên 1.571,66; SJC đứng yên 130,4 - 134,4 triệu đồng/lượng; Vietcombank bán USD khoảng 26.170 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: đóng cửa 29/12 ở 18.150 đồng (+550 đồng, +3,13%), khối ngoại mua ròng khoảng 113 tỷ đồng; hoàn tất nâng cấp ngân hàng lõi."
+   },
+   {
+    "lang": "vi",
+    "story": "Thu ngân sách 2026 ước đạt 3,134 triệu tỷ đồng, lần đầu vượt 3 triệu tỷ."
+   },
+   {
+    "lang": "vi",
+    "story": "Tô Lâm chủ trì hội nghị kiểm tra, giám sát; Cần Thơ nghiên cứu khu thương mại tự do."
+   },
+   {
+    "lang": "vi",
+    "story": "Hà Nội: từ 1/1 ô tô vào vùng phát thải thấp phải đạt khí thải mức 4."
+   },
+   {
+    "lang": "vi",
+    "story": "Không khí lạnh mạnh về miền Bắc từ đêm giao thừa; TP.HCM vào đợt nắng nóng 35-36 độ."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Ericsson's merged Asia-Pacific market area takes effect 1 January; Bank of Palestine takes 28% of Ooredoo Palestine."
+   },
+   {
+    "lang": "en",
+    "story": "UN Security Council ends Cuba meeting with no action; Cuba cuts ties with the US and halts deportation flights."
+   },
+   {
+    "lang": "en",
+    "story": "Russia and Ukraine set to swap 700 prisoners each from today."
+   },
+   {
+    "lang": "en",
+    "story": "East Coast nor'easter kills at least 5 as California braces for storms; Nigeria truck crash kills 41."
+   },
+   {
+    "lang": "en",
+    "story": "Wall Street slips; AI chiefs invited to testify 9 February; blueberry study shows 7% more brain blood flow."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Everton 0-0 Man City; Celtics win 12th straight; Australia 233/4 heading into day five at the MCG."
+   },
+   {
+    "lang": "fr",
+    "story": "Cannes : Joseph Menconi, figure du banditisme corse, abattu ; un suspect interpellé."
+   },
+   {
+    "lang": "fr",
+    "story": "Bauzemont : l'autopsie est compatible avec une noyade, sans intervention d'un tiers."
+   },
+   {
+    "lang": "fr",
+    "story": "Le Conseil constitutionnel rend ses décisions sur les budgets 2027 ce mercredi."
+   },
+   {
+    "lang": "fr",
+    "story": "Assurance habitation attendue en hausse de 8 à 9 % ; remboursement des soins dentaires en baisse au 1er janvier."
+   },
+   {
+    "lang": "fr",
+    "story": "La Grande-Motte : trois mises en examen ; APL ou avantage fiscal à choisir en 2027."
+   },
+   {
+    "lang": "fr",
+    "story": "CAC 40 -0,06 % à 8 396 points ; Haaser remporte le super-G de Bormio."
    }
   ]
  }
