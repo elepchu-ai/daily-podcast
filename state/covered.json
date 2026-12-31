@@ -1,64 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-21": [
-   {
-    "lang": "vi",
-    "story": "Số liệu mới nhất (phiên 18/12): VN-Index 1.643,33 điểm, giảm 5,3 điểm, phiên giảm thứ tư liên tiếp, thanh khoản HOSE khoảng 13.500 tỷ đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: mốc đóng cửa xác nhận gần nhất 20.400 đồng (17/12); phiên 18/12 nằm trong nhóm ngân hàng bị bán, chưa có giá đóng cửa được xác nhận."
-   },
-   {
-    "lang": "vi",
-    "story": "Ngày 22/12 kỷ niệm 82 năm Ngày thành lập Quân đội nhân dân Việt Nam."
-   },
-   {
-    "lang": "vi",
-    "story": "Mưa 30-60 mm, cục bộ trên 120 mm từ Hà Tĩnh đến Đà Nẵng đêm 19 và ngày 20/12."
-   },
-   {
-    "lang": "vi",
-    "story": "Ngành thuế tháo gỡ vướng mắc tạm hoãn xuất cảnh từ 16/12 đến cao điểm Tết."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: AT&T brings Nokia back for 600 MHz radios that work with Ericsson baseband via open RAN; Ericsson and Orange Spain AI-native RAN trial shows over 20 percent 5G downlink gain."
-   },
-   {
-    "lang": "en",
-    "story": "Premier League: Arsenal 3-2 Manchester United; Arsenal 37 points, six clear of City; United bottom on 11."
-   },
-   {
-    "lang": "en",
-    "story": "Rubio may join talks in Florida; Putin says Russia will reach its aims militarily if Kyiv refuses its demands; Zelensky floats Abu Dhabi talks after the holidays."
-   },
-   {
-    "lang": "en",
-    "story": "Kpler: Hormuz oil flows fell from 11.8 million barrels a day in November to about 10.5 million in December."
-   },
-   {
-    "lang": "en",
-    "story": "Science: early biological warning signs of rheumatoid arthritis appear years before joint symptoms."
-   },
-   {
-    "lang": "fr",
-    "story": "Budget 2027 définitivement adopté ; le délai de saisine du Conseil constitutionnel expire lundi, aucune saisine enregistrée dimanche matin."
-   },
-   {
-    "lang": "fr",
-    "story": "Lecornu et les députés Ensemble pour la République visent la rétroactivité sur les ruptures conventionnelles et le photovoltaïque."
-   },
-   {
-    "lang": "fr",
-    "story": "La majorité sénatoriale prévoit une saisine, la première sur une loi de finances depuis décembre 2023."
-   },
-   {
-    "lang": "fr",
-    "story": "Le Conseil a un mois pour statuer (huit jours en cas d'urgence) ; la promulgation avant le 31 décembre pourrait être retardée."
-   }
-  ],
   "2026-12-22": [
    {
     "lang": "vi",
@@ -703,6 +645,72 @@
    {
     "lang": "fr",
     "story": "CAC 40 -0,06 % à 8 396 points ; Haaser remporte le super-G de Bormio."
+   }
+  ],
+  "2026-12-31": [
+   {
+    "lang": "vi",
+    "story": "VN-Index phiên 30/12 tăng 2,8 điểm lên 1.574,46; SJC chiều 30/12 còn 129,2 - 133,2 triệu đồng/lượng; Vietcombank bán USD khoảng 26.210 đồng."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: giá đóng cửa xác nhận gần nhất 18.150 đồng (29/12); phiên 30/12 khối ngoại mua ròng khoảng 5,85 triệu cổ phiếu, gần 107 tỷ đồng, nhiều nhất thị trường."
+   },
+   {
+    "lang": "vi",
+    "story": "Lương tối thiểu vùng mới áp dụng từ 1/1 (vùng I 5,7 triệu đồng); Nghị định 459 sửa quy định kỷ luật cán bộ, công chức."
+   },
+   {
+    "lang": "vi",
+    "story": "Thí điểm vay vốn bằng quyền sở hữu trí tuệ với VPBank; bổ nhiệm 20 đại sứ nhiệm kỳ mới."
+   },
+   {
+    "lang": "vi",
+    "story": "Sốt xuất huyết hơn 170.000 ca, 28 tử vong; đêm giao thừa TP.HCM bắn pháo hoa 8 điểm, miền Bắc chuyển mưa rét."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Huawei projects over 1 trillion yuan revenue and flags chip scarcity; Viettel reports 20,000 5G stations, 4,800 of its own design."
+   },
+   {
+    "lang": "en",
+    "story": "Trump and Putin talk for 40 minutes; Abu Dhabi peace talks set for January; 350 prisoners each swapped before a 48-hour truce."
+   },
+   {
+    "lang": "en",
+    "story": "Cuba denies negotiations as Trump touts Rubio talks; UN warns of Sudan-Ethiopia war risk."
+   },
+   {
+    "lang": "en",
+    "story": "Google discloses theft of Gemini 4 code; China's 81-article draft AI law gets first reading; Wall Street falls a third day."
+   },
+   {
+    "lang": "en",
+    "story": "Health: a blood test corrected about 3 in 4 initial Alzheimer's misdiagnoses."
+   },
+   {
+    "lang": "en",
+    "story": "Year-end football: Arsenal go six points clear after winning at Fulham; Liverpool hit five at Villa Park; Melbourne cricket washed out."
+   },
+   {
+    "lang": "fr",
+    "story": "Le Conseil constitutionnel valide l'essentiel des budgets 2027 et censure la « taxe lapin »."
+   },
+   {
+    "lang": "fr",
+    "story": "Le site de l'Assemblée nationale défiguré par des pirates ; Cannes : la JIRS de Marseille reprend l'enquête Menconi."
+   },
+   {
+    "lang": "fr",
+    "story": "Réveillon : Champs-Élysées fermés à la circulation ; risque de tempête vendredi sur le Nord-Ouest ; pas de hausse du Smic au 1er janvier en métropole."
+   },
+   {
+    "lang": "fr",
+    "story": "Cinéma : environ 190 millions d'entrées en 2026 ; huîtres : jusqu'à 30 % de production perdue ; Deauville taxe les logements inoccupés."
+   },
+   {
+    "lang": "fr",
+    "story": "Stellantis cède sa part de StarPlus Energy à Samsung SDI ; CAC 40 +0,11 % à 8 405 points."
    }
   ]
  }
