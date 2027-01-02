@@ -1,72 +1,6 @@
 {
  "note": "Stories already covered. Read before writing; skip unless materially new.",
  "episodes": {
-  "2026-12-23": [
-   {
-    "lang": "vi",
-    "story": "VN-Index phiên 22/12 đóng cửa 1.619,59 điểm (+0,93), dứt chuỗi 5 phiên giảm; khối ngoại mua ròng hơn 380 tỷ đồng; SJC 130,5 - 134,5 triệu đồng/lượng."
-   },
-   {
-    "lang": "vi",
-    "story": "TCB: phiên 22/12 giảm khoảng 0,26%, còn khoảng 19.400 đồng; khối ngoại bán ròng nhẹ khoảng 15 tỷ đồng."
-   },
-   {
-    "lang": "vi",
-    "story": "Thu ngân sách đến 15/12 vượt dự toán gần 295.000 tỷ đồng; xuất nhập khẩu cả năm ước đạt 1.255 tỷ USD, nhập siêu khoảng 7 tỷ USD."
-   },
-   {
-    "lang": "vi",
-    "story": "Nghị định 444/2026 (hiệu lực 1/2/2027): phạt hàng giả, hàng cấm tối đa 400 triệu đồng với tổ chức, gồm cả livestream gian dối."
-   },
-   {
-    "lang": "vi",
-    "story": "Thủ tướng dự tổng kết ngành KH&CN (ngân sách 2027 khoảng 120.000 tỷ đồng); Hà Nội rét 15-19 độ, đợt lạnh mới từ khoảng 25/12."
-   },
-   {
-    "lang": "en",
-    "story": "Ericsson/telecom: SpaceX Starship Flight 16 deploys 24 Starlink V3 satellites and recovers both stages; FCC holds up Verizon copper retirement; Ericsson A share about 110 kronor on Tuesday morning."
-   },
-   {
-    "lang": "en",
-    "story": "Nvidia drops 4-5% and China threatens countermeasures over the chip export bill; OpenAI and Anthropic release new models."
-   },
-   {
-    "lang": "en",
-    "story": "Brent settles at 93.90 dollars; Iran blames the US for a deadly drone strike in Iraq."
-   },
-   {
-    "lang": "en",
-    "story": "Ukraine reports its first strike with a homegrown FP-7 ballistic missile; Serbia blast toll rises to 20; EU pays Ukraine nearly 10 billion euros; Peru landslide kills at least 23."
-   },
-   {
-    "lang": "en",
-    "story": "Health: FDA grants accelerated approval to Gilead's Zenddmya cell therapy for multiple myeloma; Spurs beat Bucks 118-103."
-   },
-   {
-    "lang": "fr",
-    "story": "Macron à Beyrouth propose une nouvelle mission multinationale pour succéder à la FINUL."
-   },
-   {
-    "lang": "fr",
-    "story": "Amine Kessaci quitte Les Écologistes et soutient Raphaël Glucksmann."
-   },
-   {
-    "lang": "fr",
-    "story": "Des entreprises forestières bloquent le dépôt pétrolier de Vern-sur-Seiche, près de Rennes."
-   },
-   {
-    "lang": "fr",
-    "story": "CAC 40 +0,55 % à 8 267 points ; STMicroelectronics et Soitec en forte baisse, Eiffage remonte."
-   },
-   {
-    "lang": "fr",
-    "story": "Avengers : Doomsday dépasse 2 millions d'entrées ; verdict au procès de la mort de Maradona."
-   },
-   {
-    "lang": "fr",
-    "story": "Sport : Lara Colturi remporte le slalom de Courchevel ; Nantes champion d'automne en handball."
-   }
-  ],
   "2026-12-24": [
    {
     "lang": "vi",
@@ -715,6 +649,72 @@
    {
     "lang": "fr",
     "story": "Domaine public 2027 : les auteurs morts en 1956, dont Paul Gadenne."
+   }
+  ],
+  "2027-01-02": [
+   {
+    "lang": "vi",
+    "story": "Giá xăng nhảy mạnh: E10 RON95 lên khoảng 20.790 đồng/lít khi VAT xăng dầu trở lại 10%."
+   },
+   {
+    "lang": "vi",
+    "story": "TCB: nghỉ giao dịch, tham chiếu phiên thứ Hai 4/1 là 18.350 đồng; chờ mùa báo cáo quý 4. Vàng SJC sáng 2/1: 129,1 - 133,1 triệu đồng/lượng."
+   },
+   {
+    "lang": "vi",
+    "story": "Thông điệp quốc gia về Năm APEC 2027; Tuần lễ Cấp cao dự kiến tại Phú Quốc 5 - 11/11."
+   },
+   {
+    "lang": "vi",
+    "story": "Ngày 1/1: 38 vụ tai nạn giao thông, 24 người chết, giảm so với đầu năm 2026."
+   },
+   {
+    "lang": "vi",
+    "story": "Miền Bắc rét đậm từ đêm 2/1; dự báo El Nino gây nguy cơ hạn mặn nửa đầu 2027."
+   },
+   {
+    "lang": "en",
+    "story": "Ericsson/telecom: Verizon's CEO says satellites cannot replace ground networks; India's new interconnection and outage compensation rules take effect."
+   },
+   {
+    "lang": "en",
+    "story": "US lifts Canadian auto tariffs to 35%; New York's AI safety law starts with 72-hour incident reporting."
+   },
+   {
+    "lang": "en",
+    "story": "Britain withdraws Tehran embassy staff; Gaza New Year strikes kill at least 14; Cuba floats dialogue; Yemen strike reported to kill 11; Xi softens tone on Taiwan."
+   },
+   {
+    "lang": "en",
+    "story": "California evacuations grow; Lithuania takes the EU Council presidency; 2027 space calendar opens with NASA's Aspera."
+   },
+   {
+    "lang": "en",
+    "story": "Sport: Leeds 3-1 Everton; Littler beats Cross 5-3 to set up a darts semi-final with Humphries."
+   },
+   {
+    "lang": "fr",
+    "story": "Tempête Éric : environ 550 000 foyers sans électricité et au moins cinq blessés."
+   },
+   {
+    "lang": "fr",
+    "story": "Réveillon : 821 véhicules incendiés, 552 interpellations, 50 policiers et gendarmes blessés."
+   },
+   {
+    "lang": "fr",
+    "story": "Montataire : l'explosion d'un feu de joie fait au moins 36 blessés ; enquête ouverte."
+   },
+   {
+    "lang": "fr",
+    "story": "Vœux de campagne de Bardella, Glucksmann, Philippe et Mélenchon, à environ 100 jours du premier tour."
+   },
+   {
+    "lang": "fr",
+    "story": "RER B rétabli, grève sur la ligne L lundi ; timbre vert à 1,67 € et Navigo à 93,40 €."
+   },
+   {
+    "lang": "fr",
+    "story": "Tour de Ski : Jules Chappaz troisième du sprint aux Rousses."
    }
   ]
  }
